@@ -1,0 +1,7 @@
+body { margin: 0; padding: 24px 32px; }
+#layout-content { max-width: 1180px; margin: 0 auto; padding: 0; }
+#layout-content p { line-height: 1.55; overflow-wrap: anywhere; }
+.pubentry[id] { scroll-margin-top: 20px; }
+@media (max-width: 650px) {
+    body { padding: 20px; }
+}

@@ -1,708 +1,396 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-  "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<!doctype html>
+<html lang="en">
 <head>
-<meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="stylesheet" href="jemdoc.css?v=20261015-topics" type="text/css" />
-<title>Qian Lou</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qian Lou | University of Central Florida</title>
+  <style>
+    :root { --ink: #1d2c3b; --blue: #24578b; --muted: #546579; --line: #d6e2ee; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #fff; color: var(--ink); font: 1rem/1.6 "Helvetica Neue", Helvetica, sans-serif; }
+    main { max-width: 1016px; margin: 0 auto; padding: 36px 32px 60px; }
+    p { text-wrap: pretty; }
+    :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+    h1,h2,p,ul,blockquote { margin: 0; }
+    h1,h2 { color: var(--blue); font-weight: 600; line-height: 1.25; }
+    h1 { font-size: 34px; letter-spacing: -.7px; }
+    h2 { font-size: 1.375rem; margin-bottom: 14px; letter-spacing: -.3px; }
+    header { display: grid; grid-template-columns: 150px minmax(0,1fr); column-gap: 28px; align-items: start; }
+    header img { grid-row: 1/3; }
+    .identity { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; overflow-wrap: anywhere; }
+    .section-links { display: flex; justify-content: space-between; margin-top: 22px; padding: 0 8px; border-block: 1px solid var(--line); font-weight: 600; }
+    .section-links a { display: flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 8px; border-block: 2px solid transparent; }
+    .section-links a:is(:hover, :focus-visible, [aria-current]) { text-decoration: none; border-bottom-color: var(--blue); background: #f4f8fc; }
+    .bio { grid-column: 2/-1; }
+    img { display: block; width: 100%; height: auto; }
+    .links { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: .9375rem; font-weight: 500; }
+    .links a { padding-block: 4px; }
+    .bio p { margin-top: 10px; }
+    .sponsors { display: flex; justify-content: space-evenly; align-items: center; margin: 12px 0 22px; }
+    .sponsors span { flex: none; background: url(images/sponsors.png) no-repeat; background-size: 1492px 665px; zoom: .50; }
+    .sponsors .openmined { width: 125px; }
+    .sponsors .nsf { width: 130px; height: 128px; background-position: -8px -513px; }
+    .sponsors .nih { width: 109px; height: 72px; background-position: -20px -78px; }
+    .sponsors .amazon { width: 144px; height: 52px; background-position: -5px -191px; }
+    .sponsors .dod { width: 119px; height: 120px; background-position: -14px -267px; }
+    .sponsors .arctic { width: 161px; height: 68px; background-position: 0 -414px; }
+    h3 { font-size: 17px; margin: 20px 0 8px; font-weight: 600; color: var(--blue); }
+    .projects { display: grid; grid-template-columns: 3fr 2fr; gap: 24px; line-height: 1.5; }
+    .projects h4 { font-size: 1em; font-weight: 600; margin: 0 0 4px; }
+    .projects li { padding: 4px 0; text-wrap: pretty; }
+    .projects span { color: var(--muted); }
+    .projects span::before { content: " / "; color: #89a0b6; padding: 0 3px; }
+    ul { padding: 0; list-style: none; }
+    section { margin-top: 36px; scroll-margin-top: 20px; }
+    #research { margin-top: 26px; }
+    section h2 { border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+    .philosophy { margin: 16px 0; }
+    .philosophy p { font: 19px/1.5 Georgia, serif; color: #324e6c; }
+    .philosophy em { color: var(--blue); }
+    blockquote { font: italic 16px/1.5 Georgia, serif; color: var(--muted); }
+    cite { display: inline-block; margin-left: 4px; font: 14px/1.5 "Helvetica Neue", Helvetica, sans-serif; }
+    .leap { margin: 18px auto 0; position: relative; }
+    .leap svg { display: block; width: 100%; }
+    .leap .compact { display: none; }
+    .leap path, .leap use.trace { fill: none; stroke: url(#ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .leap .tip { stroke: #11776f; }
+    .leap use { fill: #234662; font-size: 18px; font-weight: 500; text-anchor: middle; }
+    .leap .join { font: italic 16px Georgia, serif; fill: #486682; }
+    .leap .destination { font: bold italic 26px Georgia, serif; fill: #11776f; text-anchor: middle; }
+    .leap button { position: absolute; right: 0; bottom: 0; width: 32px; height: 32px; background: transparent; border: 0; color: var(--muted); cursor: pointer; }
+    .leap button:hover { color: var(--blue); background: #f4f8fc; }
+    .leap button::before { content: ""; display: inline-block; height: 12px; width: 4px; border-inline: 3px solid; }
+    .leap.paused button::before { height: 0; width: 0; border: 7px solid transparent; border-left: 11px solid; margin-left: 6px; }
+    .leap.draw.paused .trace { animation-play-state: paused; }
+    @media (max-width: 770px) {
+      .leap .wide { display: none; }
+      .leap { max-width: 416px; }
+      .leap .compact { display: block; }
+      .leap use { font-size: 16px; }
+      .leap .destination { font-size: 21px; }
+      .leap button { right: -12px; bottom: -6px; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .leap.draw .outline { opacity: .32; }
+      .leap.draw .trace { stroke-dasharray: 1; animation: trace 12s linear infinite; }
+      @keyframes trace {
+        0% { stroke-dashoffset: 1; }
+        75%, 92% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+    }
+    @media (prefers-reduced-motion: reduce), print { .leap button { display: none; } }
+    #lab p { margin-bottom: 10px; }
+    #lab > p { line-height: 1.72; }
+    #lab p a { text-decoration: underline; text-decoration-color: #b1c8dd; text-underline-offset: 3px; }
+    #lab p a:hover { text-decoration-color: currentColor; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 16px; font-size: 14px; }
+    .filters a { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 6px 13px; font-weight: 500; background: #f6f9fd; border: 1px solid #bed1e6; border-radius: 22px; scroll-margin-top: 120px; }
+    .filters a:hover { text-decoration: none; border-color: var(--blue); background: #eaf2fa; }
+    .filters a:focus-visible { text-decoration: none; }
+    .filters a[aria-current] { color: white; background: var(--blue); border-color: var(--blue); }
+    .filters[hidden], .papers li[hidden] { display: none; }
+    .filter-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .papers li { display: grid; grid-template-columns: 134px minmax(0, 1fr); padding: 7px 0; line-height: 1.45; align-items: baseline; }
+    .papers li:not([hidden]) ~ li:not([hidden]) { border-top: 1px solid #e8eef4; }
+    .papers span { color: var(--muted); font-size: .9375rem; }
+    .papers a { width: fit-content; text-wrap: pretty; overflow-wrap: anywhere; }
+    .papers + p { margin-top: 12px; font-weight: 500; }
+    .details { display: grid; grid-template-columns: 180px minmax(0,1fr); gap: 12px 20px; margin: 14px 0 0; }
+    .details dt { color: var(--muted); font-weight: 500; }
+    .details dd { margin: 0; }
+    .details li + li { margin-top: 5px; }
+    .details a { text-decoration: underline; text-decoration-color: #b1c8dd; text-underline-offset: 3px; }
+    .details a:hover { text-decoration-color: currentColor; }
+    .courses { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px 24px; }
+    .courses h3, #media h3 { color: var(--ink); margin: 0 0 8px; }
+    .courses .details { grid-template-columns: max-content 1fr; margin: 0; column-gap: 12px; }
+    #media h3 { margin-top: 20px; }
+    #media h3 + .details { margin-top: 6px; }
+    @media (max-width: 790px) {
+      main { padding: 25px 20px 40px; }
+      header { grid-template-columns: 96px minmax(0,1fr); column-gap: 18px; align-items: center; }
+      header img { grid-row: 1; }
+      .identity { flex-direction: column; }
+      .bio { grid-column: 1/-1; }
+      .section-links { font-size: 15px; padding: 0; }
+      .courses { grid-template-columns: 1fr; }
+      section { margin-top: 30px; }
+      h2 { font-size: 1.25rem; }
+      h1 { font-size: 29px; }
+      .philosophy p { font-size: 18px; }
+    }
+    @media (max-width: 840px) {
+      .projects { grid-template-columns: 1fr; gap: 14px; }
+      .sponsors span { zoom: .39; }
+      .sponsors .openmined { width: 106px; }
+    }
+    @media (max-width: 690px) {
+      .section-links { display: grid; grid-template-columns: 1.45fr 1fr 1.15fr; margin-top: 16px; font-size: 14px; }
+      .section-links a { padding: 0 2px; min-height: 44px; text-align: center; }
+      .section-links a:nth-child(n+4) { border-top: 1px solid var(--line); }
+    }
+    @media (max-width: 620px) {
+      section > .details { grid-template-columns: 1fr; gap: 2px; }
+      section > .details dd + dt { margin-top: 10px; }
+      .details dt { font-size: .9375rem; }
+      .sponsors { display: grid; grid-template-columns: repeat(3, 1fr); justify-items: center; gap: 12px 6px; max-width: 400px; margin: 16px auto; }
+      .sponsors .openmined { width: min(100%, 106px); }
+      .links { justify-content: space-between; column-gap: 9px; }
+      .filters { gap: 6px; }
+      .filters a { padding: 6px 6px; scroll-margin-top: 230px; }
+      .papers li { display: flex; flex-direction: column; gap: 3px; padding: 11px 0; }
+    }
+    @media (max-width: 365px) {
+      .links { justify-content: flex-start; column-gap: 16px; }
+      .sponsors span { zoom: .34; }
+      main { padding-inline: 16px; }
+      header { grid-template-columns: 78px minmax(0, 1fr); column-gap: 12px; }
+    }
+  </style>
 </head>
 <body>
-<script type="text/javascript">
-var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
-document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
-</script>
-<script type="text/javascript">
-try {
-    var pageTracker = _gat._getTracker("UA-15688631-4");
-    pageTracker._trackPageview();
-} catch(err) {}
-</script>
-
-<div id="layout-content">
-<div id="toptitle">
-<h1>Qian Lou</h1>
-</div>
-
-<!-- =========================
-     UPDATED INTRO + MISSION
-     ========================= -->
-
-<div class="profiletop">
-<img src="images/lq.jpg" alt="Qian Lou" width="250px" />
-<div class="toplinks">
-<a href="https://scholar.google.com/citations?user=SBYgXLoAAAAJ">Google Scholar</a>
-<a href="https://www.linkedin.com/in/qianlou/">LinkedIn</a>
-<a href="https://x.com/qianlife22">X</a>
-<a href="mailto:qian.lou@ucf.edu">Email</a>
-</div>
-</div>
-
-<p><a name="bio"></a></p>
-<h2>Bio</h2>
-<div class="biosection">
-<div class="biotext">
-<p>
-Qian Lou is a researcher and professor building efficient, secure, and verifiable AI systems across the model-to-infrastructure stack. His work advances mixture-of-model AI infrastructure by extending vLLM-style serving with hardware-aware routing and system support, develops model innovations that have translated into Samsung products, and builds secure-computing systems for verifiable and confidential AI. In AI security, his TrojLLM work introduced the first automated prompt-injected Trojan attack on large language models, exposing a new class of LLM security risks.
-</p>
-<p>
-His research record spans academia and industry. During his Ph.D., he published 15+ top-tier papers, including <b>three first-author NeurIPS 2019 papers</b> and 12 first-author papers in four years. At Samsung AI Center, he mentored interns whose work led to two publications and four patents. Since joining UCF in Fall 2022, he has mentored 15+ students whose work has produced 60+ papers in leading AI, security, and systems venues.
-</p>
-<p>
-He received the <b>NSF CAREER Award in 2026</b> for efficient and secure AI infrastructure and serves as PI on an <b>NIH R01</b> for healthcare AI, NSF Future CoRe for verifiable cryptographic computing, NSF SaTC for privacy-preserving data synthesis, and NSF CyberAI SFS supporting roughly 30 graduate workforce-training scholarships. His work has also received a Samsung Research Best Paper Award and Best Paper Finalist honors at PACT and ICCAD. Before joining the University of Central Florida as an Assistant Professor, he was a Senior Research Scientist at Samsung AI Center in Mountain View.
-</p>
-</div>
-</div>
-
-<div class="buttonnav">
-<a href="#research">Research</a>
-<a href="#pubs">Publications</a>
-<a href="#opensource">Open Source</a>
-<a href="#media">Media &amp; Outreach</a>
-<a href="#students">Students</a>
-<a href="#awards">Awards &amp; Service</a>
-<a href="files/Qian_Lou_CV.pdf">CV</a>
-</div>
-
-<p><a name="research"></a></p>
-<h2>Research</h2>
-<p>
-My research builds <b>AI systems across the model-to-infrastructure stack</b>, with a focus on efficiency, reliability, and security. I develop models, algorithms, and systems through cross-layer co-design spanning model architectures, dynamic execution, serving infrastructure, hardware, and secure computing. The goal is to advance AI capabilities while making increasingly dynamic and agentic AI systems more efficient and trustworthy. A list of my publications is available <a href="#pubs">here</a>.
-</p>
-
-<div class="research-directions">
-  <span class="research-directions-label">Explore my research:</span>
-  <ul aria-label="Research directions">
-    <li><a href="agentic-ai/">Agentic AI</a></li>
-    <li><a href="ai-crypto/">AI &amp; Cryptography</a></li>
-    <li><a href="ai-infra/">AI Infrastructure</a></li>
-    <li><a href="ai-safety/">AI Safety &amp; Security</a></li>
-  </ul>
-</div>
-
-<ul class="research-list">
-  <li>
-    <b>Mixture-of-model AI infrastructure.</b>
-    We develop serving systems that dynamically compose and allocate computation across models, agents, experts, and hardware. Representative work includes <a href="https://63dac.conference-program.com/presentation/?id=RESEARCH3129&sess=sess140">HW-Router</a> and <a href="https://arxiv.org/pdf/2606.11440">INFRAMIND</a> for vLLM-style mixture-of-model serving, <a href="https://arxiv.org/pdf/2602.02823">R2-Router</a> for reasoning-based model routing, <a href="https://arxiv.org/pdf/2607.13359">CoServe</a> for multi-agent orchestration, and <a href="https://arxiv.org/pdf/2606.09613">AGENTSERVESIM</a> for agentic serving simulation.
-  </li>
-  <li>
-    <b>Efficient model architectures and algorithms.</b>
-    We design lightweight, reusable, and specialized AI models through architectural innovation, compression, and model composition. Representative work includes <a href="https://openreview.net/pdf?id=GWQWAeE9EpB">DictFormer</a>, <a href="https://arxiv.org/pdf/2207.00112">low-rank language model compression</a>, and <a href="https://openreview.net/pdf?id=RFHq46pjb6">mixture-of-experts methods</a>.
-  </li>
-  <li>
-    <b>Secure and trustworthy AI infrastructure.</b>
-    We develop attacks, defenses, privacy-preserving systems, and verification frameworks for securing AI models and their underlying computation. Representative work includes <a href="https://proceedings.neurips.cc/paper_files/paper/2023/file/cf04d01a0e76f8b13095349d9caca033-Paper-Conference.pdf">TrojLLM</a> for LLM security, <a href="https://arxiv.org/pdf/2410.15215">DataSeal</a> for verifiable encrypted computation, <a href="https://arxiv.org/pdf/2604.15499">SecureRouter</a> for private model routing, and <a href="https://arxiv.org/pdf/2602.08798">CryptoGen</a> for confidential LLM generation.
-  </li>
-</ul>
-<p>
-These foundations also support trustworthy AI agents for scientific and high-stakes applications, including healthcare and secure computing.
-</p>
-
-<!-- =========================
-     NEWS (date | tags | item in ONE LINE)
-     ========================= -->
-
-<h2>News</h2>
-<div class="news-scroll">
-<table id="Highlights">
-  <tr class="r1"><td class="c1">10 / 2026</td><td class="c1">[Award]</td><td class="c2">Received an <a href="https://www.amazon.science/research-awards">Amazon Research Award</a> with $250K in gifts.</td></tr>
-  <tr class="r1"><td class="c1">09 / 2026</td><td class="c1">[Award]</td><td class="c2">Received the <a href="https://www.asemfl.org/rising-stars-portal/">2026 ASEM-FL Rising Star Award</a>.</td></tr>
-  <tr class="r1"><td class="c1">09 / 2026</td><td class="c1">[Paper]</td><td class="c2">Five first-author papers from our group have been accepted by NeurIPS 2026.</td></tr>
-  <tr class="r1"><td class="c1">09 / 2026</td><td class="c1">[Media]</td><td class="c2">Interviewed by <a href="https://www.wesh.com/article/ucf-professor-anthropic-employee-warning-ai/73676797">WESH 2 News</a> about AI safety.</td></tr>
-  <tr class="r1"><td class="c1">09 / 2026</td><td class="c1">[Award]</td><td class="c2">Received an <a href="https://grants.nih.gov/funding/activity-codes/R01">NIH R01 Award</a> as Principal Investigator.</td></tr>
-  <tr class="r1"><td class="c1">08 / 2026</td><td class="c1">[Media]</td><td class="c2">Interviewed by <a href="https://www.cecs.ucf.edu/ucf-researcher-aims-to-advance-ai-security-with-nsf-career-award/">UCF CECS</a> about the NSF CAREER Award.</td></tr>
-  <tr class="r1"><td class="c1">08 / 2026</td><td class="c1">[Paper]</td><td class="c2">Two first-author papers from our group have been accepted by EMNLP 2026 Main Conference.</td></tr>
-  <tr class="r1"><td class="c1">07 / 2026</td><td class="c1">[Workshop]</td><td class="c2">Successfully chaired the <a href="SPGAI/">DAC 2026 SPGAI Workshop</a>.</td></tr>
-  <tr class="r1"><td class="c1">07 / 2026</td><td class="c1">[Award]</td><td class="c2">Received an <a href="https://www.nsf.gov/funding/opportunities/cyberai-sfs-cyberaicorps-scholarship-service">NSF CyberAI Scholarship for Service (CyberAI SFS) Award</a>.</td></tr>
-  <tr class="r1"><td class="c1">06 / 2026</td><td class="c1">[Award]</td><td class="c2">Received the <a href="https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program">NSF CAREER Award</a>.</td></tr>
-  <tr class="r1"><td class="c1">05 / 2026</td><td class="c1">[Award]</td><td class="c2">Received an <a href="https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates">NSF REU Award</a>.</td></tr>
-  <tr class="r1"><td class="c1">05 / 2026</td><td class="c1">[Paper]</td><td class="c2">Three papers have been accepted by ICML 2026.</td></tr>
-  <tr class="r1"><td class="c1">04 / 2026</td><td class="c1">[Paper]</td><td class="c2">Our paper HBM-CASO has been accepted by ISCA 2026.</td></tr>
-  <tr class="r1"><td class="c1">04 / 2026</td><td class="c1">[Paper]</td><td class="c2">Our paper on conjunctive prompt attacks in multi-agent LLM systems has been accepted as an ACL 2026 Main Conference Oral.</td></tr>
-  <tr class="r1"><td class="c1">03 / 2026</td><td class="c1">[Paper]</td><td class="c2">Our paper about arithmetic-comparison FHE has been accepted by S&amp;P 2026.</td></tr>
-  <tr class="r1"><td class="c1">02 / 2026</td><td class="c1">[Paper]</td><td class="c2">Three papers have been accepted by DAC 2026.</td></tr>
-  <tr class="r1"><td class="c1">02 / 2026</td><td class="c1">[Paper]</td><td class="c2">Our work on copyright protection of large vision-language models has been accepted by CVPR 2026. </td></tr>
-  <tr class="r1"><td class="c1">02 / 2026</td><td class="c1">[Leaderboard]</td><td class="c2">Our LLM Router (<a href="https://arxiv.org/abs/2602.02823">R2-Router</a>) ranks #1 on <a href="https://routeworks.github.io/leaderboard">RouterArena</a>.</td></tr>
-  <tr class="r1"><td class="c1">01 / 2026</td><td class="c1">[Paper]</td><td class="c2">Our work on Agentic AI for FHE code generation has been accepted by  ICLR 2026. </td></tr>
-      <tr class="r1"><td class="c1">12 / 2025</td><td class="c1">[Paper]</td><td class="c2">One paper about Resilient FHE has been accepted by  ASPLOS 2026. </td></tr>
-       <tr class="r1"><td class="c1">12 / 2025</td><td class="c1">[Paper]</td><td class="c2">Two papers have been accepted by  ICASSP 2026. </td></tr>
-      <tr class="r1"><td class="c1">11 / 2025</td><td class="c1">[Paper]</td><td class="c2">Our work on Encrypted Computing for AI has been accepted by  PETS 2026. </td></tr>
-  <tr class="r1"><td class="c1">10 / 2025</td><td class="c1">[Paper]</td><td class="c2">One paper about Quantum Computing Security has been accepted by  NDSS 2026. </td></tr>
-  <tr class="r1"><td class="c1">09 / 2025</td><td class="c1">[Paper]</td><td class="c2">Our federated learning with encrypted aggregation (&lt;2x overhead) is accepted by NeurIPS 2025. </td></tr>
-  <tr class="r1"><td class="c1">08 / 2025</td><td class="c1">[Award]</td><td class="c2">Received an <a href="https://www.nsf.gov/funding/opportunities/satc-20-security-privacy-trust-cyberspace">NSF SaTC Award</a>.</td></tr>
-  <tr class="r1"><td class="c1">11 / 2024</td><td class="c1">[Award]</td><td class="c2">Received an <a href="https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing">NSF Future CISE Core (Future CoRe) Award</a>.</td></tr>
-</table>
-</div>
-
-<p><a name="opensource"></a></p>
-<h2>Open Source</h2>
-<ul>
-<li><p>Efficient and trustworthy machine learning: <a href="https://github.com/UCF-ML-Research">UCF-ML-Research</a></p></li>
-<li><p>Leaderboard and benchmark for agentic FHE coding: <a href="https://fhe-coder.github.io/">FHE-Coder</a></p></li>
-<li><p>Privacy-preserving computing and AI: <a href="https://github.com/UCF-Lou-Lab-PET">UCF-Lou-Lab-PET</a></p></li>
-<li><p>Universal FHE scheme: <a href="https://github.com/UCF-Lou-Lab-PET/Universal-BGV">Universal-BGV</a></p></li>
-</ul>
-
-<p><a name="media"></a></p>
-<h2>Media &amp; Outreach</h2>
-<div class="media-feature">
-<div class="media-list">
-<div class="media-item">
-<div class="highlight-kicker">Media</div>
-<p><b>WESH 2 News Interview.</b> Commentary on AI safety and warnings from Anthropic researchers. <a href="https://www.wesh.com/article/ucf-professor-anthropic-employee-warning-ai/73676797">[Read]</a></p>
-</div>
-<div class="media-item">
-<div class="highlight-kicker">Workshop</div>
-<p><b>DAC 2026 SPGAI Workshop Chair.</b> Secure and Private System Design for Generative &amp; Agentic AI. <span class="nowrap"><a href="SPGAI/">[Workshop]</a></span></p>
-<img class="media-thumb" src="images/highlights/dac-speakers.jpg" alt="SPGAI 2026 workshop speakers at DAC" />
-</div>
-<div class="media-item">
-<div class="highlight-kicker">Research Support</div>
-<p><b>Federal and industry support.</b> Research support spans secure AI infrastructure, AI security, and trustworthy computing.</p>
-<div class="compact-support">
-<img src="images/highlights/nsf-logo.png" alt="NSF logo" />
-<img src="images/highlights/nih-logo.png" alt="NIH logo" />
-<span>DoD</span>
-<span>Industry</span>
-</div>
-</div>
-</div>
-<figure class="media-photo">
-<img src="images/highlights/wesh-studio.jpg" alt="Qian Lou during a WESH 2 News interview" />
-<figcaption>WESH 2 News interview on AI safety.</figcaption>
-</figure>
-</div>
-
-<p><a name="students"></a></p>
-<h2>Students</h2>
-<p>We are a collaborative team. </p>
-<p>Current Ph.D. students:</p>
-<ul>
-<li><p>Jiaqi Xue (2023 Spring-)</p></li>
-<li><p>Rochana Prih Hastuti (2023 Fall-)</p></li>
-<li><p>Mayank Kumar (2024 Fall-)</p></li>
-<li><p>Hedong Zhang (2024 Fall-)</p></li>
-<li><p>Yifei Zhao (2024 Fall-, with Mengxin Zheng)</p></li>
-<li><p>Erwin Eko Wahyud (2024 Fall-, with Yan Solihin)</p></li>
-<li><p>Rakibul Hasan Rajib (2025 Fall-)</p></li>
-<li><p>Ahasan Kabir (2025 Fall-)</p></li>
-<li><p>Yukuan Zhang (2025 Fall-)</p></li>
-<li><p>Xi Shi (2025 Fall-)</p></li>
-</ul>
-
-<p>Graduated Ph.D. students:</p>
-<ul>
-<li><p>Mansour Al Ghanim (graduated 2025), faculty at King Khalid University</p></li>
-<li><p>Ardhi Wiratama Baskara Yudha, Senior Silicon Design Engineer at AMD</p></li>
-</ul>
-
-<figure class="lab-photo">
-<div class="lab-slider">
-<img src="images/highlights/lab-group-office.jpg" alt="Qian Lou research group photo" />
-<img src="images/highlights/lab-group-gatorland.jpg" alt="Qian Lou research group outing at Gatorland" />
-</div>
-<figcaption>A&sup3; Lab at the University of Central Florida.</figcaption>
-</figure>
-
-<!--
-<div class="infoblock">
-<div class="blockcontent">
-<ul>
-<li><p><b>Prospective Students</b>:
-We are recruiting Ph.D. students and a postdoctoral researcher to join the A&sup3; Lab at UCF.
-Interested applicants should email qian.lou@ucf.edu with the subject line:&nbsp;<b>“2026 Prospective Member – A&sup3; Lab at UCF”</b>.
-Please include your CV and a brief summary of your research experience, interests, and notable accomplishments.
-For application details, please <a href="https://www.ucf.edu/apply-to-ucf/">apply through the CS department</a> and include my name as a possible advisor in your application.
-</p>
-Have questions? Check out <a href="advisor_guide.html">my answers to the PhD Advisor Guide</a>.
-</li>
-</ul>
-</div></div>
--->
-
-<!-- =========================
-     RECENT COMMUNITY SERVICES (RESTORED)
-     ========================= -->
-<p><a name="awards"></a></p>
-<h2>Awards</h2>
-<ul>
-<li><p>2026: <a href="https://www.asemfl.org/rising-stars-portal/">ASEM-FL Rising Star Award</a></p></li>
-<li><p>2026: <a href="https://www.amazon.science/research-awards">Amazon Research Award</a>, $250K in gifts</p></li>
-<li><p>2026: <a href="https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program">NSF CAREER Award</a></p></li>
-<li><p>2026: <a href="https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates">NSF REU Award</a></p></li>
-<li><p>2026: <a href="https://grants.nih.gov/funding/activity-codes/R01">NIH R01 Award</a>, Principal Investigator</p></li>
-<li><p>2026: <a href="https://www.nsf.gov/funding/opportunities/cyberai-sfs-cyberaicorps-scholarship-service">NSF CyberAI Scholarship for Service (CyberAI SFS) Award</a></p></li>
-<li><p>2025: <a href="https://www.nsf.gov/funding/opportunities/satc-20-security-privacy-trust-cyberspace">NSF SaTC Award</a></p></li>
-<li><p>2025: Distinguished Speaker at Warren B. Nelms Annual AIoT Conference</p></li>
-<li><p>2024: <a href="https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing">NSF Future CISE Core (Future CoRe) Award</a></p></li>
-<li><p>2022: Best Paper Award at Samsung Research America</p></li>
-<li><p>2021: Luddy Outstanding Research Award from Indiana University Bloomington</p></li>
-<li><p>2020: Best Paper Finalist at ACM Parallel Architectures and Compilation Techniques (PACT)</p></li>
-<li><p>2018: Best Paper Finalist at International Conference on Computer-Aided Design (ICCAD)</p></li>
-</ul>
-
-<p><a name="patent"></a></p>
-<h2>Patents</h2>
-
-<table class="imgtable"><tr><td>
-<td align="left"><p><b>[US20240080423A1]</b> Fusion techniques for combining most significant bits and least significant bits of image data in image processing or other applications <br />
-Wenbo Li, Zhipeng Mo, Yi Wei, Burak Uzkent, Qian Lou, Yilin Shen, Hongxia Jin <br />
-[<a href="https://patentimages.storage.googleapis.com/08/bf/1a/2ebb80fde138e4/US20240080423A1.pdf">Patent (PDF)</a>]
-<br />
-</p></td></tr></table>
-
-<table class="imgtable"><tr><td>
-<td align="left"><p><b>[US20230177338A1]</b> Small and fast transformer model for multi-modal or other tasks <br />
-Qian Lou, Yen-Chang Hsu, Burak Uzkent, Ting Hua, Yilin Shen, Hongxia Jin <br />
-[<a href="https://patentimages.storage.googleapis.com/11/2a/e7/7461c4e1011178/US20230177338A1.pdf">Patent (PDF)</a>]
-<br />
-</p></td></tr></table>
-
-<table class="imgtable"><tr><td>
-<td align="left"><p><b>[US20230104491A1]</b> Small and fast transformer with shared dictionary <br />
-Qian Lou, Yilin Shen, Hongxia Jin, Ting Hua, Yen-Chang Hsu <br />
-[<a href="https://patentimages.storage.googleapis.com/80/f5/ce/209ac1829184de/US20230104491A1.pdf">Patent (PDF)</a>]
-<br />
-</p></td></tr></table>
-
-<table class="imgtable"><tr><td>
-<td align="left"><p><b>[US20230106213A1]</b> Machine learning model compression using weighted low-rank factorization <br />
-Yen-chang Hsu, Ting Hua, Feixuan Wang, Qian Lou, Yilin Shen, Hongxia Jin <br />
-[<a href="https://patentimages.storage.googleapis.com/44/5b/76/7bf27a33576171/US20230106213A1.pdf">Patent (PDF)</a>]
-<br />
-</p></td></tr></table>
-
-<table class="imgtable"><tr><td>
-<td align="left"><p><b>[US20220121947A1]</b> Method and system for secure, accurate and fast neural network inference <br />
-Qian Lou, Yilin Shen, Hongxia Jin <br />
-[<a href="https://patentimages.storage.googleapis.com/18/58/6a/cdf8c26592bc49/US20220121947A1.pdf">Patent (PDF)</a>]
-<br />
-</p></td></tr></table>
-
-<p><a name="service"></a></p>
-<h2>Service</h2>
-<ul>
-<li><p>NSF: Panelist</p></li>
-<li><p>ICLR 2026: Area Chair</p></li>
-<li><p>ACL 2026: Area Chair</p></li>
-<li><p>NeurIPS 2025: Area Chair</p></li>
-<li><p>CCS 2026: Program Committee</p></li>
-<li><p>NDSS 2026: Program Committee</p></li>
-<li><p>GLSVLSI 2025: Track Chair</p></li>
-<li><p>ISCA: Program Committee</p></li>
-<li><p>DAC: Technical Program Committee</p></li>
-<li><p>ISCA 2023: Local Area Chair</p></li>
-<li><p>Tiny and Fair ML Design Contest Organizer at ESWEEK 2023</p></li>
-<li><p>IEEE Transactions on Information Forensics and Security: Technical Program Committee</p></li>
-<li><p>AI for Content Creation (AI4CC) Workshop @ CVPR 2024: Area Chair</p></li>
-<li><p>AAAI: Senior Program Committee</p></li>
-</ul>
-
-
-<p><a name="pubs"></a></p>
-<h2>Publications</h2>
-* indicates students and staff under my supervision
-
-<!-- =========================
-     NEW (prepend before previous publications; do not delete old ones)
-     ========================= -->
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 26]</b> Chain-of-Route: State-Aware LLM Routing for Multi-Turn Conversations <br />
-Jiaqi Xue*, Mengxin Zheng, Heng Huang, Qian Lou <br />
-<i>Advances in Neural Information Processing Systems (NeurIPS), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 26]</b> Learning Latency-Aware Orchestration for Multi-Agent Systems <br />
-Xi Shi*, Mengxin Zheng, Qian Lou <br />
-<i>Advances in Neural Information Processing Systems (NeurIPS), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 26]</b> RealM: A Unified Red-Teaming Benchmark for Physical-World VLMs <br />
-Yifei Zhao*, Qian Lou, Mengxin Zheng <br />
-<i>Advances in Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track, 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 26]</b> PRO: Enabling Precise and Robust Text Watermark for Open-Source LLMs <br />
-Jiaqi Xue*, Yifei Zhao*, Mansour Al Ghanim, Shangqian Gao, Ruimin Sun, Qian Lou, Mengxin Zheng <br />
-<i>Advances in Neural Information Processing Systems (NeurIPS), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 26]</b> CipherFlow: Hardware-Aware Compiler Framework for Low-Latency Hybrid Secure Inference <br />
-Hedong Zhang*, Mengxin Zheng, Qian Lou <br />
-<i>Advances in Neural Information Processing Systems (NeurIPS), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[EMNLP 26]</b> Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems <br />
-Rakibul Hasan Rajib*, Mengxin Zheng, Qian Lou <br />
-<i>Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference, 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[EMNLP 26]</b> Evaluating LLM Watermarking for Clinical EHR: Detectability, Style Shifts, and Helpfulness <br />
-Rochana Prih Hastuti*, Rian Adam Rajagede, Mengxin Zheng, Qian Lou <br />
-<i>Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference, 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICML 26]</b> FHAIM: Fully Homomorphic AIM For Private Synthetic Data Generation <br />
-Mayank Kumar*, Qian Lou, Paulo Barreto, Martine De Cock, Sikha Pentyala <br />
-<i>International Conference on Machine Learning (ICML), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICML 26]</b> MemIncept: Steering LLM Agents via Cooperative Stealthy Memory Injections <br />
-Nan Yan, Qian Lou, Jiarong Xing <br />
-<i>International Conference on Machine Learning (ICML), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICML 26]</b> R2-Router: A New Paradigm for LLM Routing with Reasoning <br />
-Jiaqi Xue *, Qian Lou, Jiarong Xing, Heng Huang <br />
-<i>International Conference on Machine Learning (ICML), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ISCA 26]</b> HBM-CASO: A Coordinated Approach to HBM System-Level and On-Die ECC <br />
-Ruizhi Zhu, Yanan Guo, Huize Li, Weidong Cao, Qian Lou, Xin Xin <br />
-<i>ACM Annual International Symposium on Computer Architecture (ISCA), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ACL 26]</b> Conjunctive Prompt Attacks in Multi-Agent LLM Systems <br />
-Nokimul Hasan Arif*, Qian Lou, Mengxin Zheng <br />
-<i>Annual Meeting of the Association for Computational Linguistics (ACL), Main Conference Oral, 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[S&amp;P 26]</b> Efficient Arithmetic-and-Comparison Homomorphic Encryption with Space Switching <br />
-Erwin Eko Wahyudi*, Yan Solihin, Qian Lou <br />
-<i>IEEE Symposium on Security and Privacy (S&amp;P), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[DAC 26]</b> HW-Router: Hardware-Aware Routing for Scalable Multi-LLM Serving <br />
-Ahasan Kabir*, Jiaqi Xue, Mengxin Zheng, Qian Lou <br />
-<i>Design Automation Conference (DAC), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[DAC 26]</b> SecureRoute: Input-Adaptive Encrypted Routing for Efficient and Accurate MPC-Based Transformer Inference <br />
-Yukuan Zhang*, Mengxin Zheng, Qian Lou <br />
-<i>Design Automation Conference (DAC), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[CVPR 26]</b> SIF: Semantically In-Distribution Fingerprints for Large Vision-Language Models <br />
-Yifei Zhao*, Qian Lou, Mengxin Zheng <br />
-<i>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[PoPETs 26]</b> SoK: Can Fully Homomorphic Encryption Support General AI Computation? A Functional and Cost Analysis <br />
-Jiaqi Xue*, Xin Xin, Wei Zhang, Mengxin Zheng, Qianqian Song, Minxuan Zhou, Yushun Dong, Dongjie Wang, Xun Chen, Jiafeng Xie, Liqiang Wang, David Mohaisen, Hongyi Wu, Qian Lou <br />
-<i>Proceedings on Privacy Enhancing Technologies (PoPETs), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ASPLOS 26]</b> ReliaFHE: Resilient Design for Fully Homomorphic Encryption Accelerators <br />
-Fan Li, Mayank Kumar*, Ruizhi Zhu, Mengxin Zheng, Qian Lou, Xin Xin <br />
-<i>ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[SaTML 26]</b> RobPI: Robust Private Inference against Malicious Client <br />
-Jiaqi Xue*, Mengxin Zheng, Qian Lou <br />
-<i>IEEE Conference on Secure and Trustworthy Machine Learning (SaTML), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 26]</b> FHE-Coder: Secure Agentic Code Generation for Fully Homomorphic Encryption <br />
-Mayank Kumar*, Jiaqi Xue, Mengxin Zheng, Qian Lou <br />
-<i>International Conference on Learning Representations (ICLR), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICASSP 26]</b> VQEzy: An Open-Source Dataset for Parameter Initialization in Variational Quantum Eigensolvers <br />
-Chi Zhang*, Mengxin Zheng, Qian Lou, Hui Min Leung, Fan Chen <br />
-<i>IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICASSP 26]</b> DiffQ: Unified Parameter Initialization for Variational Quantum Algorithms via Diffusion Models <br />
-Chi Zhang*, Mengxin Zheng, Qian Lou, Fan Chen <br />
-<i>IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2026</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 25]</b> DictPFL: Efficient and Private Federated Learning on Encrypted Gradients <br />
-Jiaqi Xue*, Mayank Kumar*, Yuzhang Shang, Shangqian Gao, Rui Ning, Mengxin Zheng, Xiaoqian Jiang, Qian Lou <br />
-<i>Conference on Neural Information Processing Systems (NeurIPS), 2025</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[EMNLP 25]</b> Evaluating the Robustness and Accuracy of Text Watermarking Under Real-World Cross-Lingual Manipulations <br />
-Mansour Al Ghanim*, Jiaqi Xue*, Rochana Prih Hastuti*, Mengxin Zheng, Yan Solihin, Qian Lou <br />
-<i>Conference on Empirical Methods in Natural Language Processing (EMNLP), 2025</i>
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[EMNLP 25]</b> Factuality Beyond Coherence: Evaluating LLM Watermarking Methods for Medical Texts <br />
-Rochana Prih Hastuti*, Rian Adam Rajagede, Mansour Al Ghanim*, Mengxin Zheng, Qian Lou <br />
-<i>Conference on Empirical Methods in Natural Language Processing (EMNLP), 2025</i>
-</p></td></tr></table>
-
-<!-- =========================
-     PREVIOUS PUBLICATIONS (kept; not deleted)
-     ========================= -->
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[DAC 25]</b> zkVC: Fast Zero-Knowledge Proof for Private and Verifiable Computing <br />
-Yancheng Zhang*, Mengxin Zheng, Xun Chen, Jingtong Hu, Weidong Shi, Lei Ju, Yan Solihin, Qian Lou <br />
-<i>Design Automation Conference (DAC), 2025</i><br />
-[<a href="https://arxiv.org/abs/2504.12217">Paper (PDF)</a>] [<a href="https://github.com/UCF-Lou-Lab-PET/zkformer">Code</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 25]</b> CipherPrune: Efficient and Scalable Private Transformer Inference <br />
-Yancheng Zhang*, Jiaqi Xue*, Mengxin Zheng, Mimi Xie, Mingzhe Zhang, Lei Jiang, Qian Lou <br />
-<i>International Conference on Learning Representations (ICLR), 2025</i><br />
-[<a href="https://openreview.net/pdf?id=mUMvr33FTu">Paper (PDF)</a>] [<a href="https://anonymous.4open.science/r/CipherPrune-8AEC">Code</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[S&amp;P 25]</b> DataSeal: Ensuring the Verifiability of Private Computation on Encrypted Data <br />
-Muhammad Husni Santriaji*, Jiaqi Xue*, Yancheng Zhang*, Qian Lou, Yan Solihin <br />
-<i>IEEE Symposium on Security and Privacy (S&amp;P), 2025</i><br />
-[<a href="https://www.computer.org/csdl/proceedings-article/sp/2025/223600a078/21B7RlxV5Ly">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 24]</b> HEPrune: Fast Private Training of Deep Neural Networks With Encrypted Data Pruning <br />
-Yancheng Zhang*, Mengxin Zheng, Yuzhang Shang, Xun Chen, Qian Lou <br />
-<i>Conference on Neural Information Processing Systems (NeurIPS), 2024</i><br />
-[<a href="https://openreview.net/pdf?id=y2fAmldTIf">Paper (PDF)</a>] [<a href="https://github.com/UCF-Lou-Lab-PET/Private-Data-Prune">Code</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[EMNLP 24]</b> BadFair: Backdoored Fairness Attacks with Group-conditioned Triggers <br />
-Jiaqi Xue*, Qian Lou, Mengxin Zheng <br />
-<i>Conference on Empirical Methods in Natural Language Processing (EMNLP), 2024</i><br />
-[<a href="https://aclanthology.org/2024.findings-emnlp.484/">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[EMNLP 24]</b> Jailbreaking LLMs with Arabic Transliteration and Arabizi <br />
-Mansour Al Ghanim*, Saleh Almohaimeed, Mengxin Zheng, Yan Solihin, Qian Lou <br />
-<i>Conference on Empirical Methods in Natural Language Processing (EMNLP), 2024</i><br />
-[<a href="https://aclanthology.org/2024.emnlp-main.1034/">Paper (PDF)</a>] [<a href="https://github.com/SecureDL/arabic_jailbreak">Code</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[MICRO 24]</b> Trinity: A General Purpose FHE Accelerator <br />
-Xianglong Deng, Shengyu Fan, Zhicheng Hu, Zhuoyu Tian, Zihao Yang, Jiangrui Yu, Dingyuan Cao, Dan Meng, Rui Hou, Meng Li, Qian Lou, Mingzhe Zhang <br />
-<i>IEEE/ACM International Symposium on Microarchitecture (MICRO), 2024</i><br />
-[<a href="https://arxiv.org/abs/2410.13405">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[CCS-WAHC 24]</b> HEBridge: Connecting Arithmetic and Logic Operations in FV-style HE Schemes <br />
-Yancheng Zhang*, Xun Chen, Qian Lou <br />
-<i>Workshop on Encrypted Computing &amp; Applied Homomorphic Cryptography (WAHC), 2024</i><br />
-[<a href="https://dl.acm.org/doi/abs/10.1145/3689945.3694807">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[CCS-LAMPS 24]</b> TrojFair: Trojan Fairness Attacks <br />
-Jiaqi Xue*, Mengxin Zheng, Yi Sheng, Lei Yang, Qian Lou, Lei Jiang <br />
-<i>Workshop on Large AI Systems and Models with Privacy and Safety Analysis (LAMPS), 2024</i><br />
-[<a href="https://dl.acm.org/doi/10.1145/3689217.3690620">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[CCS-LAMPS 24]</b> CryptoTrain: Fast Secure Training on Encrypted Data <br />
-Jiaqi Xue*, Yancheng Zhang*, Yanshan Wang, Xueqiang Wang, Hao Zheng, Qian Lou <br />
-<i>Workshop on Large AI Systems and Models with Privacy and Safety Analysis (LAMPS), 2024</i><br />
-[<a href="https://dl.acm.org/doi/10.1145/3689217.3690617">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ACL 24]</b> CR-UTP: Certified Robustness against Universal Text Perturbations on Large Language Models <br />
-Qian Lou, Xin Liang*, Jiaqi Xue*, Yancheng Zhang*, Rui Xie, Mengxin Zheng <br />
-<i>Findings of the Association for Computational Linguistics (ACL), 2024</i><br />
-[<a href="https://aclanthology.org/2024.findings-acl.588.pdf">Paper (PDF)</a>] [<a href="https://github.com/UCF-ML-Research/CR-UTP">Code</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ISLPED 24]</b> OFHE: An Electro-Optical Accelerator for Discretized TFHE <br />
-Mengxin Zheng, Cheng Chu, Qian Lou, Nathan Youngblood, Mo Li, Sajjad Moazeni, Lei Jiang <br />
-<i>IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED), 2024</i><br />
-[<a href="https://dl.acm.org/doi/abs/10.1145/3665314.3670839">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[PACT 24]</b> BoostCom: Towards Efficient Universal Fully Homomorphic Encryption by Boosting the Word-wise Comparisons <br />
-Ardhi Wiratama Baskara Yudha*, Jiaqi Xue*, Qian Lou, Huiyang Zhou, Yan Solihin <br />
-<i>ACM International Conference on Parallel Architectures and Compilation Techniques (PACT), 2024</i><br />
-[<a href="https://dl.acm.org/doi/abs/10.1145/3656019.3676893">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ECCV 24]</b> WBP: Training-time Backdoor Attacks through Weight Bit Poisoning. <br />
-Kunbei Cai, Zhenkai Zhang, Qian Lou, Fan Yao <br />
-<i>European Conference on Computer Vision (ECCV), 2024</i><br />
-[<a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/08195.pdf">Paper (PDF)</a>] [<a href="https://github.com/casrl/WBP">Code</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ECCV 24]</b> SSL-Cleanse: Trojan detection and mitigation in self-supervised learning. <br />
-Mengxin Zheng, Jiaqi Xue, Zihao Wang, Xun Chen, Qian Lou, Lei Jiang, Xiaofeng Wang <br />
-<i>European Conference on Computer Vision (ECCV), 2024</i><br />
-[<a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/11933.pdf">Paper (PDF)</a>] [<a href="https://github.com/UCF-ML-Research/SSL-Cleanse">Code</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[Mathematics 24]</b> Unveiling Fall Triggers in Older Adults: A Machine Learning Graphical Model Analysis <br />
-Tho Nguyen, Ladda Thiamwong, Qian Lou, Rui Xie <br />
-<i>Mathematics, 2024</i><br />
-[<a href="https://doi.org/10.3390/math12091271">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NAACL 24]</b> TrojFSP: Trojan Insertion in Few-shot Prompt Tuning <br />
-Mengxin Zheng, Jiaqi Xue*, Xun Chen, Yanshan Wang, Qian Lou, Lei Jiang <br />
-<i>North American Chapter of the Association for Computational Linguistics (NAACL), 2024</i><br />
-[<a href="https://aclanthology.org/2024.naacl-long.64/">Paper (PDF)</a>] [<a href="https://github.com/UCF-ML-Research/TrojFSP">Code</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 23]</b> TrojLLM: A Black-box Trojan Prompt Attack on Large Language Models <br />
-Jiaqi Xue*, Mengxin Zheng, Ting Hua, Yilin Shen, Yepeng Liu, Ladislau Boloni, Qian Lou <br />
-<i>Conference on Neural Information Processing Systems (NeurIPS), 2023</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ECAI 23]</b> TrojBits: A Hardware Aware Inference-Time Attack on Transformer-Based Language Models <br />
-Mansour Al Ghanim*, Muhammad Santriaji*, Qian Lou, Yan Solihin <br />
-<i>European Conference on Artificial Intelligence (ECAI), 2023</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ISQED 23]</b> PriML: An Electro-Optical Accelerator for Private Machine Learning on Encrypted Data <br />
-Mengxin Zheng, Fan Chen, Lei Jiang, Qian Lou <br />
-<i>International Symposium on Quality Electronic Design (ISQED), 2023</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 23]</b> TrojText: Invisible Test-time Trojan Insertion <br />
-Qian Lou, Yepeng Liu*, Bo Feng <br />
-<i>International Conference on Learning Representations (ICLR), 2023</i><br />
-[<a href="https://openreview.net/pdf?id=ja4Lpp5mqc2">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[CVPR 23]</b> TrojViT: Trojan Insertion in Vision Transformers <br />
-Mengxin Zheng, Qian Lou, Lei Jiang <br />
-<i>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023</i><br />
-[<a href="https://arxiv.org/abs/2208.13049">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[DAC 23]</b> Primer: Privacy-Preserving Transformer on Encrypted Data <br />
-Mengxin Zheng, Qian Lou, Lei Jiang <br />
-<i>Design Automation Conference (DAC), 2023</i><br />
-[<a href="https://arxiv.org/pdf/2303.13679.pdf">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[CVPR 22]</b> Lite-MDETR: A Lightweight Multi-Modal Detector <br />
-Qian Lou, Yen-Chang Hsu, Burak Uzkent, Ting Hua, Yilin Shen, Hongxia Jin <br />
-<i>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022</i><br />
-[<a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Lou_Lite-MDETR_A_Lightweight_Multi-Modal_Detector_CVPR_2022_paper.pdf">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[DAC 22]</b> MATCHA: A Fast and Energy-Efficient Accelerator for Fully Homomorphic Encryption over the Torus <br />
-Lei Jiang, Qian Lou, Nrushad Joshi <br />
-<i>Design Automation Conference (DAC), 2022</i><br />
-[<a href="https://arxiv.org/abs/2202.08814">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 22]</b> Language model compression with weighted low-rank factorization <br />
-Yen-Chang Hsu, Ting Hua, Sungen Chang, Qian Lou, Yilin Shen, Hongxia Jin <br />
-<i>International Conference on Learning Representations (ICLR), 2022</i><br />
-[<a href="https://openreview.net/forum?id=uPv9Y3gmAI5">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 22]</b> DictFormer: Tiny Transformer with Shared Dictionary <br />
-Qian Lou, Ting Hua, Yen-Chang Hsu, Yilin Shen, Hongxia Jin <br />
-<i>International Conference on Learning Representations (ICLR), 2022</i><br />
-[<a href="https://openreview.net/forum?id=GWQWAeE9EpB">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[DATE 22]</b> coxHE: A software hardware co-design framework for FPGA acceleration of homomorphic computation <br />
-Mingqin Han, Yilian Zhu, Qian Lou, Zimeng Zhou, Shanqing Guo, Lei Ju <br />
-<i>Design, Automation and Test in Europe Conference (DATE), 2022</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[EMNLP 21]</b> Low Latency Privacy-Preserving Text Analysis With GRU <br />
-Bo Feng, Qian Lou, Geoffrey C. Fox, Lei Jiang <br />
-<i>Conference on Empirical Methods in Natural Language Processing (EMNLP), 2021</i><br />
-[<a href="https://arxiv.org/abs/2010.11796">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICML 21]</b> HEMET: A Homomorphic-Encryption-Friendly Privacy-Preserving Mobile Neural Network Architecture <br />
-Qian Lou, Lei Jiang <br />
-<i>International Conference on Machine Learning (ICML), 2021</i><br />
-[<a href="https://arxiv.org/pdf/2106.00038.pdf">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[IJCAI 21]</b> Automatic Mixed-Precision Quantization Search of BERT <br />
-Changsheng Zhao, Ting Hua, Yilin Shen, Qian Lou, Hongxia Jin <br />
-<i>International Joint Conference on Artificial Intelligence (IJCAI), 2021</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 21]</b> SAFENet: A Secure, Accurate, and Fast Neural Network Inference <br />
-Qian Lou, Yilin Shen, Hongxia Jin, Lei Jiang <br />
-<i>International Conference on Learning Representations (ICLR), 2021</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 20]</b> Falcon: Fast Spectral Inference on Encrypted Data <br />
-Qian Lou, Wenjie Lu, Cheng Hong, Lei Jiang <br />
-<i>Conference on Neural Information Processing Systems (NeurIPS), 2020</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 20]</b> AutoPrivacy: Automated Layer-wise Parameter Selection for Secure Neural Network Inference <br />
-Qian Lou, Bian Song, Lei Jiang <br />
-<i>Conference on Neural Information Processing Systems (NeurIPS), 2020</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 20]</b> Glyph: Fast and Accurately Training Deep Neural Networks on Encrypted Data <br />
-Qian Lou, Bo Feng, Geoffrey C. Fox, Lei Jiang <br />
-<i>Conference on Neural Information Processing Systems (NeurIPS), 2020</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[PACT 20]</b> Helix: Algorithm/Architecture Co-design for Accelerating Nanopore Genome Base-calling <br />
-Qian Lou, Sarath Janga, Lei Jiang <br />
-<i>ACM International Conference on Parallel Architectures and Compilation Techniques (PACT), 2020</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 20]</b> AutoQ: Automated Kernel-Wise Neural Network Quantization <br />
-Qian Lou, Feng Guo, Minje Kim, Lantao Liu, Lei Jiang <br />
-<i> International Conference on Learning Representations (ICLR), 2020 </i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[DATE 20]</b> LightBulb: A Photonic-Nonvolatile-Memory-based Accelerator for Binarized Convolutional Neural Networks <br />
-Farzinah Zokaee, Qian Lou, N. Youngblood, Weichen Liu, Lei Jiang <br />
-<i>Design, Automation and Test in Europe Conference (DATE), 2020</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ASP-DAC 20]</b> MindReading: An Ultra-Low-Power Photonic Accelerator for EEG-based Human Intention Recognition <br />
-Qian Lou, Weichen Liu, Wenyang Liu, Feng Guo, Lei Jiang <br />
-<i>Asia and South Pacific Design Automation Conference (ASP-DAC), 2020</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 19]</b> SHE: A Fast and Accurate Deep Neural Network for Encrypted Data <br />
-Qian Lou, Lei Jiang <br />
-<i>Conference on Neural Information Processing Systems (NeurIPS), 2019</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[DATE 19]</b> HolyLight: A Nanophotonic Accelerator for Deep Learning in Data Centers <br />
-Weichen Liu, Wenyang Liu, Yichen Ye, Qian Lou, Yiyuan Xie, Lei Jiang <br />
-<i>Design, Automation and Test in Europe Conference (DATE), 2019</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[ICCAD 18]</b> 3DICT: a reliable and QoS capable mobile process-in-memory architecture for lookup-based CNNs in 3D XPoint ReRAMs <br />
-Qian Lou, Wujie Wen, Lei Jiang <br />
-<i>IEEE/ACM International Conference on Computer-Aided Design (ICCAD), 2018</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[CAL 18]</b> BRAWL: A Spintronics-Based Portable Basecalling-in-Memory Architecture for Nanopore Genome Sequencing <br />
-Qian Lou, Lei Jiang <br />
-<i>IEEE Computer Architecture Letters, 2018</i> <br />
-<br />
-</p></td></tr></table>
-
-<table class="imgtable pubentry"><tr><td align="left"><p><b>[NVMSA 17]</b> Runtime and reconfiguration dual-aware placement for SRAM-NVM hybrid FPGAs <br />
-Qian Lou, Mengying Zhao, Lei Ju, Chun Xue, Jingtong Hu, Zhiping Jia <br />
-<i>IEEE Non-Volatile Memory Systems and Applications Symposium (NVMSA), 2017</i> <br />
-<br />
-</p></td></tr></table>
-
-
-
-</div>
+  <main>
+    <header>
+      <img src="images/lq.jpg" alt="Qian Lou" width="787" height="813">
+      <div class="identity">
+        <h1>Qian Lou</h1>
+        <a href="mailto:qian.lou@ucf.edu">qian.lou@ucf.edu</a>
+      </div>
+      <div class="bio" id="awards">
+        <p>Qian Lou, an assistant professor at the University of Central Florida, leads <a href="#lab">LoopLeap Lab</a>. A former senior research scientist at Samsung Research America, he contributed to Samsung products and is named on six patents. In 2026, he received the NSF CAREER Award, the ASEM-FL Rising Star Award, the Amazon Research Award, and the OpenMined Research Award. He also received an NIH R01 grant as principal investigator. He earned a PACT 2020 Best Paper nomination and Samsung Research's 2022 Best Paper Award.</p>
+      </div>
+    </header>
+    <nav class="section-links" aria-label="Homepage sections">
+      <a href="#research">Research</a>
+      <a href="#lab">Lab</a>
+      <a href="#pubs">Publications</a>
+      <a href="#media">Outreach &amp; Media</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#service">Service</a>
+    </nav>
+    <section id="research">
+      <h2>Research</h2>
+      <p>How can we build AI that learns and reasons more effectively, runs efficiently and securely, and helps people make new discoveries? My group advances the design of AI models and computing systems and develops new applications in science, healthcare, and other high-impact fields.</p>
+      <h3 id="sponsors">Sponsors</h3>
+      <div class="sponsors" aria-labelledby="sponsors" role="group">
+        <span class="nsf" role="img" aria-label="National Science Foundation"></span>
+        <span class="nih" role="img" aria-label="National Institutes of Health"></span>
+        <span class="amazon" role="img" aria-label="Amazon"></span>
+        <img class="openmined" src="images/openmined.svg" alt="OpenMined">
+        <span class="dod" role="img" aria-label="Department of Defense"></span>
+        <span class="arctic" role="img" aria-label="Arctic Wolf"></span>
+      </div>
+      <h3>Current Sponsored Projects</h3>
+      <div class="projects">
+        <div>
+          <h4>Principal Investigator (PI)</h4>
+          <ul>
+            <li>NSF CAREER <span>Secure AI computing</span></li>
+            <li>NIH R01 <span>AI agents for healthcare and the foundations of collaborative AI</span></li>
+            <li>Amazon Research Award <span>Efficient foundation models</span></li>
+            <li>NSF SaTC <span>Data privacy and synthetic data</span></li>
+            <li>NSF CISE Core <span>Secure computing systems</span></li>
+            <li>DoD Pathfinder <span>AI security</span></li>
+            <li>NSF REU <span>Undergraduate research</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Co-Principal Investigator (Co-PI)</h4>
+          <ul>
+            <li>NSF CyberAI SFS <span>Cybersecurity education</span></li>
+            <li>Arctic Wolf <span>AI for cybersecurity</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="lab">
+      <h2>LoopLeap Lab</h2>
+      <div class="philosophy">
+        <p>At LoopLeap, experiments challenge our theories, engineering puts science to work, and each solution reveals new problems. What we discover shapes what we teach, and our students bring new questions to our research. <em>Those loops create the conditions for new leaps.</em></p>
+        <blockquote>&ldquo;&hellip;a succession of little things that are brought together.&rdquo; <cite><a href="https://vangoghletters.org/vg/letters/let274/letter.html">Vincent van Gogh, 1882</a></cite></blockquote>
+        <div class="leap" role="group" aria-label="Four feedback loops lead to a leap: Theory and Experiments, Science and Engineering, Problems and Solutions, Research and Education.">
+          <svg width="0" height="0" aria-hidden="true">
+            <defs>
+              <linearGradient id="ink">
+                <stop stop-color="#83abc5"/><stop offset=".6" stop-color="#24578b"/><stop offset="1" stop-color="#11776f"/>
+              </linearGradient>
+              <text id="loop-theory"><tspan x="0" y="-15">Theory</tspan><tspan class="join" x="0" y="5">and</tspan><tspan x="0" y="26">Experiments</tspan></text>
+              <text id="loop-science"><tspan x="0" y="-15">Science</tspan><tspan class="join" x="0" y="5">and</tspan><tspan x="0" y="26">Engineering</tspan></text>
+              <text id="loop-problems"><tspan x="0" y="-15">Problems</tspan><tspan class="join" x="0" y="5">and</tspan><tspan x="0" y="26">Solutions</tspan></text>
+              <text id="loop-research"><tspan x="0" y="-15">Research</tspan><tspan class="join" x="0" y="5">and</tspan><tspan x="0" y="26">Education</tspan></text>
+            </defs>
+          </svg>
+          <svg class="wide" viewBox="0 0 960 169" aria-hidden="true">
+            <g class="outline"><path id="wide-line" pathLength="1" d="M8 152 Q63 162 123 140
+              C251 96 216 19 123 19 S-5 96 123 140
+              Q230 178 337 136 C466 85 429 13 337 13 S208 85 337 136
+              Q444 178 551 131 C674 77 645 17 551 17 S428 77 551 131
+              Q658 178 765 125 C891 63 851 7 765 7 S639 63 765 125
+              C846 165 901 110 923 41"/></g>
+            <use class="trace" href="#wide-line"/>
+            <path class="tip" d="M905 52 L923 41 L931 61"/>
+            <text class="destination" x="924" y="25">Leap</text>
+            <use href="#loop-theory" x="123" y="69"/><use href="#loop-science" x="337" y="65"/>
+            <use href="#loop-problems" x="551" y="65"/><use href="#loop-research" x="765" y="55"/>
+          </svg>
+          <svg class="compact" viewBox="0 0 400 318" aria-hidden="true">
+            <g class="outline"><path id="compact-line" pathLength="1" d="M5 144 Q43 149 94 128
+              C206 82 176 10 94 10 S-18 82 94 128
+              Q183 165 272 124 C384 72 354 6 272 6 S160 72 272 124
+              C375 172 390 101 392 145 C395 198 7 136 7 183
+              C7 223 -1 327 94 291 C206 249 176 180 94 180 S-18 249 94 291
+              Q183 325 272 284 C384 232 354 173 272 173 S160 232 272 284
+              Q355 322 375 211"/></g>
+            <use class="trace" href="#compact-line"/>
+            <path class="tip" d="M361 222 L375 211 L381 228"/>
+            <text class="destination" x="371" y="197">Leap</text>
+            <use href="#loop-theory" x="94" y="59"/><use href="#loop-science" x="272" y="55"/>
+            <use href="#loop-problems" x="94" y="226"/><use href="#loop-research" x="272" y="219"/>
+          </svg>
+          <button type="button" aria-label="Pause loop animation" hidden></button>
+        </div>
+      </div>
+      <p>I have mentored 15 graduate students and published more than 100 papers in machine learning (NeurIPS, ICML, ICLR), AI computing and infrastructure (ASPLOS, MICRO, ISCA, DAC), language and vision (ACL, EMNLP, CVPR), and security and privacy (IEEE S&amp;P, NDSS, SaTML, PoPETs). Our lab builds tools for efficient models (<a href="https://openreview.net/forum?id=GWQWAeE9EpB">DictFormer</a>, <a href="./publications.html#cacheport">CachePort</a>), model routing and agent coordination (<a href="https://github.com/loopleap-lab/R2-Router">R2-Router</a>, <a href="https://github.com/loopleap-lab/MultiTurnRoute">MultiTurnRoute</a>, <a href="https://github.com/loopleap-lab/LAMaS">LAMaS</a>), and private computing (<a href="https://fhe-coder.github.io/">FHE-Coder</a>, <a href="./publications.html#fhevolve">FHEvolve</a>, <a href="https://github.com/loopleap-lab/CipherFlow">CipherFlow</a>). Several of our students have earned fellowships, including the Graduate Dean&rsquo;s Dissertation Completion Fellowship, the FCI Cluster Fellowship, and ORC Fellowships. Our students and alumni have worked at AMD, Samsung, and Amazon, and one graduate joined the faculty at King Khalid University.</p>
+      <div class="links" id="students"><a href="./loopleap-lab/#people">Students and alumni</a><a href="https://github.com/loopleap-lab">Lab GitHub</a><a href="https://scholar.google.com/citations?user=SBYgXLoAAAAJ">Google Scholar</a></div>
+    </section>
+    <section id="pubs">
+      <h2>Selected Publications</h2>
+      <nav class="filters" aria-label="Filter selected publications" hidden>
+        <a href="#pubs">All</a>
+        <a href="#ai-foundations" id="ai-foundations">AI Foundations</a>
+        <a href="#systems" id="systems">AI Computing &amp; Infrastructure</a>
+        <a href="#security" id="security">Security &amp; Privacy</a>
+        <a href="#applications" id="applications">AI for Science &amp; Applications</a>
+      </nav>
+      <span class="filter-status" role="status"></span>
+      <ul class="papers">
+        <li data-topics="systems"><span>ICLR 2027</span><a href="https://openreview.net/forum?id=ws9A4dwlOj">KVLease: Dynamic KV Memory Sharing for Mixture-of-Models Inference</a></li>
+        <li data-topics="security applications"><span>ICLR 2027</span><a href="https://openreview.net/forum?id=YHSlikDOqO">FHEvolve: Constraint-Guided Evolution of Efficient FHE Programs</a></li>
+        <li data-topics="ai-foundations security"><span>ICLR 2027</span><a href="https://openreview.net/forum?id=7Idfb1oBwM">From Capability to Alignment: Repurposing MoE Routing for Safety</a></li>
+        <li data-topics="security applications"><span>SaTML 2027</span><a href="https://arxiv.org/abs/2406.00083">BadRAG: Identifying Vulnerabilities in Retrieval Augmented Generation of Large Language Models</a></li>
+        <li data-topics="ai-foundations systems"><span>NeurIPS 2026</span><a href="https://github.com/loopleap-lab/MultiTurnRoute">MultiTurnRoute: A Platform for Building and Evaluating Multi-Turn LLM Routers</a></li>
+        <li data-topics="systems security"><span>NeurIPS 2026</span><a href="https://github.com/loopleap-lab/CipherFlow">CipherFlow: Compiling AI Programs for Efficient Cryptographically Secure Inference</a></li>
+        <li data-topics="ai-foundations systems"><span>ICML 2026</span><a href="https://arxiv.org/abs/2602.02823">R2-Router: A New Paradigm for LLM Routing with Reasoning</a></li>
+        <li data-topics="systems security"><span>ASPLOS 2026</span><a href="https://dl.acm.org/doi/10.1145/3779212.3790211">ReliaFHE: Resilient Design for Fully Homomorphic Encryption Accelerators</a></li>
+        <li data-topics="systems"><span>ISCA 2026</span><a href="https://ieeexplore.ieee.org/document/11617925">HBM-CASO: A Coordinated Approach to HBM System-Level and On-Die ECC</a></li>
+        <li data-topics="security"><span>IEEE S&amp;P 2026</span><a href="https://arxiv.org/pdf/2604.19890">Efficient Arithmetic-and-Comparison Homomorphic Encryption with Space Switching</a></li>
+        <li data-topics="ai-foundations security applications"><span>ICLR 2026</span><a href="https://openreview.net/forum?id=4F1py5vQXm">FHE-Coder: Benchmarking Secure Agentic Code Generation for Fully Homomorphic Encryption</a></li>
+        <li data-topics="systems"><span>DAC 2026</span><a href="https://arxiv.org/abs/2608.14575">HW-Router: Hardware-Aware Routing for Scalable Multi-LLM Serving</a></li>
+        <li data-topics="security applications"><span>ICML 2026</span><a href="https://arxiv.org/pdf/2602.05838">FHAIM: Fully Homomorphic AIM for Private Synthetic Data Generation</a></li>
+        <li data-topics="systems security"><span>PoPETs 2026</span><a href="https://www.petsymposium.org/popets/2026/popets-2026-0066.php">SoK: Can Fully Homomorphic Encryption Support General AI Computation? A Functional and Cost Analysis</a></li>
+        <li data-topics="security"><span>IEEE S&amp;P 2025</span><a href="https://www.computer.org/csdl/proceedings-article/sp/2025/223600a078/21B7RlxV5Ly">DataSeal: Ensuring the Verifiability of Private Computation on Encrypted Data</a></li>
+        <li data-topics="ai-foundations systems security"><span>ICLR 2025</span><a href="https://openreview.net/forum?id=mUMvr33FTu">CipherPrune: Efficient and Scalable Private Transformer Inference</a></li>
+        <li data-topics="systems security"><span>MICRO 2024</span><a href="https://arxiv.org/abs/2410.13405">Trinity: A General Purpose FHE Accelerator</a></li>
+        <li data-topics="ai-foundations systems"><span>ICLR 2022</span><a href="https://openreview.net/forum?id=GWQWAeE9EpB">DictFormer: Tiny Transformer with Shared Dictionary</a></li>
+        <li data-topics="ai-foundations systems"><span>ICLR 2022</span><a href="https://openreview.net/forum?id=uPv9Y3gmAI5">Language Model Compression with Weighted Low-Rank Factorization</a></li>
+        <li data-topics="ai-foundations systems security"><span>ICLR 2021</span><a href="https://openreview.net/forum?id=Cz3dbFm5u-">SAFENet: A Secure, Accurate, and Fast Neural Network Inference</a></li>
+        <li data-topics="systems applications"><span>PACT 2020</span><a href="https://arxiv.org/abs/2008.03107">Helix: Algorithm/Architecture Co-design for Accelerating Nanopore Genome Base-calling</a></li>
+      </ul>
+      <p><a href="./publications.html">View publication list &rarr;</a></p>
+    </section>
+    <section id="media">
+      <h2>Outreach &amp; Media</h2>
+      <dl class="details">
+        <dt>University news</dt>
+        <dd><ul>
+          <li><a href="https://www.ucf.edu/news/7-ucf-researchers-named-rising-stars-by-the-academy-of-science-engineering-and-medicine-of-florida/">Building the Foundations for AI&rsquo;s Next Leap</a> (ASEM-FL Rising Star profile)</li>
+          <li><a href="https://www.cecs.ucf.edu/ucf-researcher-aims-to-advance-ai-security-with-nsf-career-award/">Advancing AI security with an NSF CAREER Award</a></li>
+        </ul></dd>
+        <dt>External media</dt>
+        <dd><a href="https://www.wesh.com/article/ucf-professor-anthropic-employee-warning-ai/73676797">WESH 2 News interview</a> on AI safety and concerns raised by Anthropic researchers.</dd>
+      </dl>
+      <h3>Selected talks</h3>
+      <dl class="details">
+        <dt>Penn State, 2026</dt>
+        <dd>Building Trustworthy AI Infrastructure through AI&ndash;Cryptography Co-Design</dd>
+        <dt>University of Florida, 2025</dt>
+        <dd>Distinguished speaker, Warren B. Nelms Annual AIoT Conference</dd>
+        <dt>Florida State University, 2024</dt>
+        <dd><a href="https://www.cs.fsu.edu/talk20241122/">Towards Efficient and Practical Privacy-Preserving Computing and AI</a></dd>
+      </dl>
+    </section>
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <div class="courses">
+        <div>
+          <h3>University of Central Florida</h3>
+          <dl class="details">
+            <dt>CDA 5106</dt><dd>Advanced Computer Architecture</dd>
+            <dt>CAP 6614</dt><dd>Current Topics in Machine Learning</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Indiana University Bloomington</h3>
+          <dl class="details">
+            <dt>IFT 4030/7030</dt><dd>Machine Learning for Signal Processing</dd>
+            <dt>ENGR-E599</dt><dd>Introduction to Intelligent Systems</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section id="service">
+      <h2>Service</h2>
+      <dl class="details">
+        <dt>Area chair</dt><dd>NeurIPS, ICML, ICLR, ACL</dd>
+        <dt>Program committees</dt><dd>USENIX Security, ACM CCS, NDSS, HPCA, ISCA, DAC, ICCAD, AAAI (senior PC)</dd>
+        <dt>Workshop chair</dt><dd><a href="./SPGAI/">Secure and Private System Design for Generative &amp; Agentic AI</a> (SPGAI at DAC 2026)</dd>
+        <dt>Workshop area chair</dt><dd>AI for Content Creation (AI4CC at CVPR 2024)</dd>
+        <dt>Track chair</dt><dd>Hardware Security, GLSVLSI 2025&ndash;2026</dd>
+        <dt>Panelist</dt><dd>National Science Foundation</dd>
+      </dl>
+    </section>
+  </main>
+  <script>
+    const filters = document.querySelector('.filters');
+    const sections = document.querySelectorAll('.section-links a');
+    const links = [...filters.querySelectorAll('a')];
+    const papers = [...document.querySelectorAll('.papers li')];
+    const matchesTopic = (paper, link) => link === links[0] || paper.dataset.topics.split(' ').includes(link.id);
+
+    function filterPapers() {
+      const current = links.find(link => link.hash === location.hash) || links[0];
+      const section = current === links[0] ? location.hash : '#pubs';
+      for (const link of sections) {
+        if (link.hash === section) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      }
+      for (const link of links) {
+        if (link === current) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      }
+      for (const paper of papers) {
+        paper.hidden = !matchesTopic(paper, current);
+      }
+      document.querySelector('.filter-status').textContent = 'Selected publications: ' + current.textContent;
+    }
+
+    // Keep the filter bar in place on clicks while preserving shareable links.
+    filters.addEventListener('click', event => {
+      const link = event.target.closest('a');
+      if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (link.hash !== location.hash) history.pushState(null, '', link.hash);
+      filterPapers();
+    });
+    filters.hidden = false;
+    window.addEventListener('hashchange', filterPapers);
+    filterPapers();
+    if ('IntersectionObserver' in window) {
+      const diagram = document.querySelector('.leap');
+      const toggle = diagram.querySelector('button');
+      toggle.hidden = false;
+      toggle.addEventListener('click', () => {
+        const paused = diagram.classList.toggle('paused');
+        toggle.setAttribute('aria-label', paused ? 'Resume loop animation' : 'Pause loop animation');
+      });
+      const visibility = new IntersectionObserver(([entry]) => {
+        diagram.classList.toggle('draw', entry.intersectionRatio >= 0.6);
+      }, { threshold: 0.6 });
+      visibility.observe(diagram);
+    }
+  </script>
 </body>
 </html>
