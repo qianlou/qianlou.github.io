@@ -1,11 +1,9 @@
-\cvsection{Open-Source and Artifacts}
-\cvitem{\textbf{Model routing and output-budget selection:} \href{https://github.com/UCF-ML-Research/R2-Router}{R2-Router}.}
-\cvitem{\textbf{Efficient and trustworthy machine learning:} \href{https://github.com/UCF-ML-Research}{UCF-ML-Research}.}
-\cvitem{\textbf{Secure computing and AI systems:} \href{https://github.com/UCF-Lou-Lab-PET}{UCF-Lou-Lab-PET}.}
+\cvsection{Open Source and Research Tools}
+\cvitem{\href{https://github.com/loopleap-lab}{LoopLeap Lab on GitHub} \quad \href{https://github.com/loopleap-lab/R2-Router}{R2-Router} / \href{https://github.com/loopleap-lab/MultiTurnRoute}{MultiTurnRoute} / \href{https://github.com/loopleap-lab/LAMaS}{LAMaS} / \href{https://github.com/loopleap-lab/CipherFlow}{CipherFlow}}
 \cvsection{Selected Research Contributions and Impact}
 \begin{itemize}
-\item \textbf{Efficient model architectures and algorithms.} DictFormer and weighted low-rank compression (ICLR 2022) reduce model size through shared representations and factorization. AutoQ (ICLR 2020) studies automated quantization; Lite-MDETR (CVPR 2022) extends compact model design to multimodal detection. DictFormer was patented and translated into Samsung products.
-\item \textbf{Mixture-of-model serving and runtime control.} HW-Router (DAC 2026) brings hardware awareness to multi-model serving. R2-Router (ICML 2026) selects models and output budgets; Chain-of-Route and latency-aware orchestration (NeurIPS 2026) study stateful routing and multi-agent execution.
-\item \textbf{Infrastructure-aware control and simulation.} \href{https://arxiv.org/pdf/2606.11440}{INFRAMIND} and \href{https://arxiv.org/pdf/2606.09613}{AgentServeSim} (preprints) connect execution decisions to queueing, cache state, and serving-policy search. AgentServeSim is evaluated against real vLLM deployments.
-\item \textbf{Hardware-aware, reliable execution.} HBM-CASO (ISCA 2026) coordinates error correction for high-bandwidth memory. CipherFlow (NeurIPS 2026) plans hybrid secure inference with hardware and network awareness. ReliaFHE (ASPLOS 2026) and MATCHA (DAC 2022) address resilience and efficiency in encrypted-computing accelerators.
+\item \textbf{Model architecture.} DictFormer and weighted low-rank compression (ICLR 2022) reduce model storage through parameter sharing and factorization. DictFormer contributed to patents and Samsung products.
+\item \textbf{Mixture-of-model serving.} HW-Router (DAC 2026) and R2-Router (ICML 2026) account for hardware and reasoning budgets. MultiTurnRoute and LAMaS (NeurIPS 2026) extend these decisions to conversations and agent coordination.
+\item \textbf{Shared memory.} KVShareArena (ICLR 2027) benchmarks cache reuse across contexts and checkpoints. CachePort studies transfer across model families, and KVLease allocates memory across models as demand changes (ICLR 2027).
+\item \textbf{Reliable hardware and compilers.} HBM-CASO (ISCA 2026) coordinates error correction in high-bandwidth memory. ReliaFHE (ASPLOS 2026) studies accelerator reliability. CipherFlow (NeurIPS 2026) uses measured hardware and network costs to plan private inference.
 \end{itemize}

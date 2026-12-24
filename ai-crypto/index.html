@@ -1,224 +1,140 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Qian Lou's research on AI-assisted cryptography and cryptography-protected AI: cryptographic foundations, secure compilers, private applications, and agentic programming." />
-<link rel="stylesheet" href="../jemdoc.css?v=20260912f" />
-<link rel="stylesheet" href="topic.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Qian Lou | AI and Cryptography</title>
+<meta name="description" content="He designs cryptographic primitives and compilers for private computation and verification. His group also builds AI agents that generate and optimize programs for encrypted data, checking both the result and how the program handles sensitive inputs.">
+<link rel="stylesheet" href="../ai-crypto/topic.css?v=loopleap">
 </head>
-<body class="topic-page">
+<body>
 <a class="skip-link" href="#research">Skip to research</a>
-<main id="layout-content">
-<div id="toptitle">
-<p class="backlink"><a href="../index.html">All research / Main homepage</a></p>
-<h1>Qian Lou</h1>
+<main>
+<div class="breadcrumb"><a href="../">Qian Lou</a> / AI and Cryptography</div>
+<header id="bio">
+<img src="../images/lq.jpg" width="787" height="813" alt="Qian Lou">
+<div class="identity"><h1>Qian Lou</h1><a href="mailto:qian.lou@ucf.edu">qian.lou@ucf.edu</a></div>
+<div class="bio">
+<p>Qian Lou is an assistant professor at the University of Central Florida and leads <a href="../#lab">LoopLeap Lab</a>. He designs cryptographic primitives and compilers for private computation and verification. His group also builds AI agents that generate and optimize programs for encrypted data, checking both the result and how the program handles sensitive inputs.</p>
+<p>He received the 2026 NSF CAREER Award and leads projects supported by NSF, NIH and Amazon. Previously, he was a senior research scientist at Samsung Research America, where his work contributed to Samsung products.</p>
+<div class="links"><a href="../files/Qian_Lou_CV_AI_Crypto.pdf">AI and Cryptography CV</a><a href="https://github.com/loopleap-lab">Lab GitHub</a><a href="https://scholar.google.com/citations?user=SBYgXLoAAAAJ">Google Scholar</a><a href="https://www.linkedin.com/in/qianlou/">LinkedIn</a><a href="https://x.com/qianlife22">X</a></div>
 </div>
-
-<div class="profiletop">
-<img src="../images/lq.jpg" alt="Qian Lou" width="250" />
-<div class="toplinks">
-<a href="https://scholar.google.com/citations?user=SBYgXLoAAAAJ">Google Scholar</a>
-<a href="https://www.linkedin.com/in/qianlou/">LinkedIn</a>
-<a href="https://x.com/qianlife22">X</a>
-<a href="mailto:qian.lou@ucf.edu">Email</a>
-</div>
-</div>
-
-<section aria-labelledby="bio">
-<h2 id="bio">Bio</h2>
-<div class="biosection">
-<p>Qian Lou is a researcher and professor at the University of Central Florida, serving as Principal Investigator on projects supported by NSF, NIH, and Amazon. His research develops AI infrastructure for secure and private computation, private verification, and privacy-preserving learning and data synthesis. He has developed new cryptographic primitives and compilers that enable new AI applications, and develops AI agents for cryptanalysis and cryptographic programming. His goal is to unlock the value of sensitive and distributed data while expanding AI's capabilities and applications.</p>
-<p>He received the <strong>NSF CAREER Award in 2026</strong>. His work appears in leading AI, security, and systems venues, including NeurIPS, ICML, ICLR, IEEE S&amp;P, and DAC. Before joining UCF, he was a Senior Research Scientist at Samsung AI Center in Mountain View. His work has received a Samsung Research Best Paper Award and Best Paper Finalist honors at PACT and ICCAD.</p>
-</div>
-</section>
-
-<nav class="buttonnav" aria-label="Page sections">
-<a href="#research">Research</a>
-<a href="#pubs">Publications</a>
-<a href="#opensource">Open Source</a>
-<a href="#people">People</a>
-<a href="#funding">Funding &amp; Recognition</a>
-<a href="#service">Service</a>
-<a href="../files/Qian_Lou_CV_AI_Crypto.pdf">CV</a>
+</header>
+<nav aria-label="Page sections">
+<a href="#research">Research</a><a href="#pubs">Publications</a><a href="#opensource">Open Source</a><a href="#people">People</a><a href="#funding">Funding &amp; Recognition</a><a href="#service">Service</a>
 </nav>
+<section id="research">
+<h2>AI and Cryptography</h2>
+<p class="question">How can AI use sensitive data and verify results without exposing the underlying records?</p>
+<p>Organizations may be willing to share an answer but not the data behind it. We design ways to compute on protected inputs, check the result and limit what a released dataset reveals. We also study how AI can help developers write the software these tasks require.</p>
+<h2 id="crypto-for-ai">I. Crypto for AI</h2>
+<p>We connect three layers: the operations a model needs, the compiler that chooses how to run them and the application that determines what must stay private.</p>
 
-<section aria-labelledby="research">
-<h2 id="research">Research</h2>
-<p><strong>How can AI infrastructure enable secure and private computation, private verification, and private learning and data synthesis?</strong></p>
-<p>Driven by this question, our research aims to unlock sensitive data without exposing it, enable verification over private data, and unleash the potential of underused &ldquo;dark data&rdquo; and distributed data. Through these advances, we aim to expand AI's capabilities, scale its deployment, and enable new applications.</p>
-<p>We pursue this goal through two connected directions: <em>Crypto for AI</em> and <em>AI for Crypto</em>. Crypto for AI pursues native-complexity, general-purpose, and verifiable homomorphic encryption (nuvFHE) primitives and sub-linear zero-knowledge proofs for general matrix multiplication (redZKP), and develops compilers such as CipherFlow. Our compiler dynamically and automatically maps AI computation graphs from frameworks such as PyTorch to secure computation graphs using fully homomorphic encryption (FHE), nuvFHE, secure multiparty computation (MPC), and related techniques. These efforts support secure applications in AI training, inference, verification, and data synthesis. We also combine cryptographic foundations with complementary techniques, including trusted hardware and differential privacy. AI for Crypto develops agents for cryptanalysis and for generating and optimizing cryptographic programs under explicit functional and security checks.</p>
-
-<h3 id="crypto-for-ai" class="research-direction">I. Crypto for AI</h3>
-<p>We co-design cryptographic primitives, compilers, and applications to make private computation and verification practical for AI.</p>
-
-<h4 id="foundations">Primitives for private computation and verification</h4>
-<p>We pursue native-complexity, general-purpose, and verifiable homomorphic encryption through <strong>nuvFHE</strong>, alongside <strong>redZKP</strong> for sub-linear zero-knowledge proofs for general matrix multiplication. Our foundational work addresses complementary challenges:</p>
+<h3 id="foundations">Private computation and verification</h3>
+<p>Keeping inputs secret and checking a result are different goals. We study homomorphic encryption, secure multiparty computation and trusted hardware for private computation, and zero-knowledge proofs for private verification.</p>
 <ul class="project-list">
-<li><strong>Efficient encrypted computation.</strong> SHE (NeurIPS 2019) co-designs model representations and encrypted arithmetic to reduce computation costs. <a href="https://proceedings.neurips.cc/paper_files/paper/2019/file/56a3107cad6611c8337ee36d178ca129-Paper.pdf">[Paper]</a></li>
-<li><strong>General-purpose encrypted operations.</strong> Universal-BGV (IEEE S&amp;P 2026) connects arithmetic and comparison within one FHE scheme. <a href="https://arxiv.org/pdf/2604.19890">[Paper]</a> <a href="https://github.com/UCF-Lou-Lab-PET/Universal-BGV">[Code]</a></li>
-<li><strong>Verifiable encrypted computation.</strong> DataSeal (IEEE S&amp;P 2025) adds checks for the correctness of supported encrypted computations. <a href="https://arxiv.org/pdf/2410.15215">[Paper]</a></li>
-<li><strong>Private verification.</strong> zkVC (DAC 2025) accelerates zero-knowledge proofs for matrix computations while protecting the server's private information. <a href="https://arxiv.org/pdf/2504.12217">[Paper]</a> <a href="https://github.com/UCF-Lou-Lab-PET/zkformer">[Code]</a></li>
+<li><a href="#pub-universal-bgv">Universal-BGV</a> supports arithmetic and comparison within one encryption scheme. <a href="#pub-dataseal">DataSeal</a> adds checks to supported encrypted computations. <a href="#pub-zkvc">zkVC</a> studies private verification of matrix computations using zero-knowledge proofs.</li>
+<li>Our longer-term goals include general-purpose, verifiable homomorphic encryption with native computational complexity (nuvFHE) and sublinear proofs for matrix multiplication (redZKP).</li>
 </ul>
 
-<h4 id="compilers">Compilers connecting AI models to secure execution</h4>
-<p>Our compiler research connects AI computation graphs with secure execution, coordinating model transformations, cryptographic protocols, and hardware choices.</p>
+<h3 id="compilers">From a model to a private execution plan</h3>
+<p>A choice that saves time for one operation may slow down the next if the data must change format.</p>
 <ul class="project-list">
-<li><strong>CipherFlow (NeurIPS 2026).</strong> Plans hybrid secure inference using model dependencies and measured hardware and network costs, reducing redundant planning work while coordinating protocol and placement choices. <a href="#pub-cipherflow">[Publication]</a></li>
-<li><strong>HEMET (ICML 2021) and SAFENet (ICLR 2021).</strong> Establish model co-design techniques that reduce protected inference costs while accounting for accuracy. <a href="https://arxiv.org/pdf/2106.00038">[HEMET paper]</a> <a href="https://openreview.net/pdf?id=Cz3dbFm5u-">[SAFENet paper]</a></li>
+<li><a href="#pub-cipherflow">CipherFlow</a> uses model dependencies and measured hardware and network costs to plan inference with homomorphic encryption and secure multiparty computation. <a href="#pub-hemet">HEMET</a> and <a href="#pub-safenet">SAFENet</a> adapt model architectures to the cost of protected inference.</li>
 </ul>
 
-<h4 id="applications">Applications enabled by privacy and verification</h4>
-<p>We use these foundations to support private learning, inference, verification, and data synthesis. Where appropriate, we combine cryptographic protection with trusted hardware and differential privacy.</p>
+<h3 id="applications">Private learning and data synthesis</h3>
+<p>Protecting a source record during computation does not by itself protect the person when new data are released.</p>
 <ul class="project-list">
-<li><strong>Private learning.</strong> DictPFL (NeurIPS 2025) supports federated learning with encrypted gradients. <a href="https://arxiv.org/pdf/2510.21086">[Paper]</a></li>
-<li><strong>Private inference.</strong> SecureRoute (DAC 2026) protects adaptive model selection and inference using MPC. The public preprint is titled <em>SecureRouter</em>. <a href="https://arxiv.org/pdf/2604.15499">[Paper]</a></li>
-<li><strong>Private data synthesis.</strong> FHAIM (ICML 2026) combines encrypted computation with differential privacy to protect source data and the release of synthetic data. <a href="https://arxiv.org/pdf/2602.05838">[Paper]</a></li>
-<li><strong>Healthcare AI.</strong> Our ongoing NIH R01 develops evidence-grounded collaborative agents for bacterial infection decision support, motivating protected access to sensitive institutional data alongside clinical validation and clinician oversight. <a href="#funding-nih">[Funding]</a></li>
+<li><a href="#pub-fhaim">FHAIM</a> combines encrypted computation on source data with differential privacy for synthetic data. <a href="#pub-dictpfl">DictPFL</a> studies encrypted gradients in federated learning, and <a href="#pub-secureroute">SecureRoute</a> protects model selection and inference.</li>
+<li>Our NIH R01 on collaborative agents for bacterial infections motivates questions about access to clinical evidence across institutions. This is ongoing research, not a deployed clinical system.</li>
 </ul>
 
-<h3 id="agentic-crypto" class="research-direction">II. AI for Crypto</h3>
-<p>We develop AI agents for cryptanalysis and for generating and optimizing cryptographic software, with functional and security requirements guiding the process.</p>
+<h2 id="agentic-crypto">II. AI for Crypto</h2>
+<p>A program can return the right answer while exposing an input it was supposed to keep private. We therefore check how it computes the answer as well as what it returns.</p>
 <ul class="project-list">
-<li><strong>Cryptographic programming.</strong> FHE-Coder (ICLR 2026) combines task formalization, relevant documentation, and external checks to generate functional and secure FHE programs. <a href="https://openreview.net/pdf?id=4F1py5vQXm">[Paper]</a> <a href="https://fhe-coder.github.io/">[Benchmark &amp; project]</a></li>
-<li><strong>Cryptographic optimization (ongoing).</strong> We study agents that improve implementations using execution measurements while preserving functional and security requirements.</li>
-<li><strong>Cryptanalysis (ongoing).</strong> We investigate AI-assisted analysis of cryptographic constructions and implementations.</li>
-</ul>
-<p><strong>Connecting the two directions.</strong> Protected AI applications reveal performance bottlenecks and implementation needs. Our longer-term goal is to use this evidence to guide AI-assisted cryptographic development, with proposed improvements undergoing validation before returning to the secure computing stack.</p>
-</section>
-
-<section aria-labelledby="pubs">
-<h2 id="pubs">Selected Publications</h2>
-<p class="publication-note">* indicates students and staff under my supervision. <a href="../index.html#pubs">Complete publication list</a>.</p>
-<table id="pub-cipherflow" class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 26]</b> CipherFlow: Hardware-Aware Compiler Framework for Low-Latency Hybrid Secure Inference <br />
-Hedong Zhang*, Mengxin Zheng, Qian Lou <br />
-<i>Advances in Neural Information Processing Systems (NeurIPS), 2026</i>
-</p></td></tr></table>
-
-<table id="pub-fhaim" class="imgtable pubentry"><tr><td align="left"><p><b>[ICML 26]</b> FHAIM: Fully Homomorphic AIM For Private Synthetic Data Generation <br />
-Mayank Kumar*, Qian Lou, Paulo Barreto, Martine De Cock, Sikha Pentyala <br />
-<i>International Conference on Machine Learning (ICML), 2026</i><br />[<a href="https://arxiv.org/pdf/2602.05838">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-universal-bgv" class="imgtable pubentry"><tr><td align="left"><p><b>[S&amp;P 26]</b> Efficient Arithmetic-and-Comparison Homomorphic Encryption with Space Switching <br />
-Erwin Eko Wahyudi*, Yan Solihin, Qian Lou <br />
-<i>IEEE Symposium on Security and Privacy (S&amp;P), 2026</i><br />[<a href="https://arxiv.org/pdf/2604.19890">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-secureroute" class="imgtable pubentry"><tr><td align="left"><p><b>[DAC 26]</b> SecureRoute: Input-Adaptive Encrypted Routing for Efficient and Accurate MPC-Based Transformer Inference <br />
-Yukuan Zhang*, Mengxin Zheng, Qian Lou <br />
-<i>Design Automation Conference (DAC), 2026</i><br />[<a href="https://arxiv.org/pdf/2604.15499">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-reliafhe" class="imgtable pubentry"><tr><td align="left"><p><b>[ASPLOS 26]</b> ReliaFHE: Resilient Design for Fully Homomorphic Encryption Accelerators <br />
-Fan Li, Mayank Kumar*, Ruizhi Zhu, Mengxin Zheng, Qian Lou, Xin Xin <br />
-<i>ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2026</i><br />[<a href="https://dl.acm.org/doi/10.1145/3779212.3790211">Publisher</a>]
-</p></td></tr></table>
-
-<table id="pub-fhe-coder" class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 26]</b> FHE-Coder: Secure Agentic Code Generation for Fully Homomorphic Encryption <br />
-Mayank Kumar*, Jiaqi Xue, Mengxin Zheng, Qian Lou <br />
-<i>International Conference on Learning Representations (ICLR), 2026</i><br />[<a href="https://openreview.net/pdf?id=4F1py5vQXm">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-dictpfl" class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 25]</b> DictPFL: Efficient and Private Federated Learning on Encrypted Gradients <br />
-Jiaqi Xue*, Mayank Kumar*, Yuzhang Shang, Shangqian Gao, Rui Ning, Mengxin Zheng, Xiaoqian Jiang, Qian Lou <br />
-<i>Conference on Neural Information Processing Systems (NeurIPS), 2025</i><br />[<a href="https://arxiv.org/pdf/2510.21086">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-zkvc" class="imgtable pubentry"><tr><td align="left"><p><b>[DAC 25]</b> zkVC: Fast Zero-Knowledge Proof for Private and Verifiable Computing <br />
-Yancheng Zhang*, Mengxin Zheng, Xun Chen, Jingtong Hu, Weidong Shi, Lei Ju, Yan Solihin, Qian Lou <br />
-<i>Design Automation Conference (DAC), 2025</i><br />[<a href="https://arxiv.org/pdf/2504.12217">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-cipherprune" class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 25]</b> CipherPrune: Efficient and Scalable Private Transformer Inference <br />
-Yancheng Zhang*, Jiaqi Xue*, Mengxin Zheng, Mimi Xie, Mingzhe Zhang, Lei Jiang, Qian Lou <br />
-<i>International Conference on Learning Representations (ICLR), 2025</i><br />[<a href="https://arxiv.org/pdf/2502.16782">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-dataseal" class="imgtable pubentry"><tr><td align="left"><p><b>[S&amp;P 25]</b> DataSeal: Ensuring the Verifiability of Private Computation on Encrypted Data <br />
-Muhammad Husni Santriaji*, Jiaqi Xue*, Yancheng Zhang*, Qian Lou, Yan Solihin <br />
-<i>IEEE Symposium on Security and Privacy (S&amp;P), 2025</i><br />[<a href="https://arxiv.org/pdf/2410.15215">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-hemet" class="imgtable pubentry"><tr><td align="left"><p><b>[ICML 21]</b> HEMET: A Homomorphic-Encryption-Friendly Privacy-Preserving Mobile Neural Network Architecture <br />
-Qian Lou, Lei Jiang <br />
-<i>International Conference on Machine Learning (ICML), 2021</i><br />[<a href="https://arxiv.org/pdf/2106.00038">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-safenet" class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 21]</b> SAFENet: A Secure, Accurate, and Fast Neural Network Inference <br />
-Qian Lou, Yilin Shen, Hongxia Jin, Lei Jiang <br />
-<i>International Conference on Learning Representations (ICLR), 2021</i><br />[<a href="https://openreview.net/pdf?id=Cz3dbFm5u-">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-she" class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 19]</b> SHE: A Fast and Accurate Deep Neural Network for Encrypted Data <br />
-Qian Lou, Lei Jiang <br />
-<i>Conference on Neural Information Processing Systems (NeurIPS), 2019</i><br />[<a href="https://proceedings.neurips.cc/paper_files/paper/2019/file/56a3107cad6611c8337ee36d178ca129-Paper.pdf">Paper (PDF)</a>]
-</p></td></tr></table>
-</section>
-
-<section aria-labelledby="opensource">
-<h2 id="opensource">Open Source</h2>
-<ul class="project-list">
-<li><a href="https://fhe-coder.github.io/">FHE-Coder</a>: benchmark and project resources for agentic FHE programming.</li>
-<li><a href="https://github.com/UCF-Lou-Lab-PET/Universal-BGV">Universal-BGV</a>: FHE arithmetic and comparison through space switching.</li>
-<li><a href="https://github.com/UCF-Lou-Lab-PET/zkformer">zkVC</a>: zero-knowledge proofs for private and verifiable computing.</li>
-<li><a href="https://github.com/UCF-Lou-Lab-PET">UCF-Lou-Lab-PET</a>: our group's privacy-preserving computing and AI repositories.</li>
+<li><a href="#pub-fhe-coder">FHE-Coder</a> combines specifications, documentation and functional and security checks to generate programs for fully homomorphic encryption. <a href="#pub-fhevolve">FHEvolve</a> extends this work to improving efficiency under explicit constraints.</li>
 </ul>
 </section>
-
-<section aria-labelledby="people">
-<h2 id="people">People</h2>
-<p>This research brings together students and collaborators working on cryptographic computing and AI systems. Selected student contributors include:</p>
-<ul class="project-list">
-<li><strong>Mayank Kumar</strong>: FHE-Coder and FHAIM.</li>
-<li><strong>Jiaqi Xue</strong>: FHE-Coder, DataSeal, and private learning.</li>
-<li><strong>Hedong Zhang</strong>: CipherFlow and secure inference compilation.</li>
-<li><strong>Yukuan Zhang</strong>: SecureRoute and private model routing.</li>
-<li><strong>Erwin Eko Wahyudi</strong> (with Yan Solihin): Universal-BGV.</li>
-</ul>
-<p>Collaborators across these projects include Mengxin Zheng, Yan Solihin, Lei Jiang, Paulo Barreto, Martine De Cock, and Sikha Pentyala. <a href="../index.html#students">Meet the full research group</a>.</p>
+<section id="pubs">
+<h2>Selected Publications</h2>
+<p class="note">* Students and staff under my supervision. <a href="../publications.html">Full publication list &rarr;</a></p>
+<article id="pub-fhevolve"><div class="venue">ICLR 2027</div><div><h3>FHEvolve: Constraint-Guided Evolution of Efficient FHE Programs</h3><p>Mayank Kumar*, Xin Xin, Mengxin Zheng, Qian Lou</p><div class="note">International Conference on Learning Representations (ICLR), 2027 <a href="https://openreview.net/forum?id=YHSlikDOqO">OpenReview</a></div></div></article>
+<article id="pub-cipherflow"><div class="venue">NeurIPS 2026</div><div><h3>CipherFlow: Compiling AI Programs for Efficient Cryptographically Secure Inference</h3><p>Hedong Zhang*, Mengxin Zheng, Qian Lou</p><div class="note">Advances in Neural Information Processing Systems (NeurIPS), 2026 <a href="https://openreview.net/forum?id=2b0g4FkPGD">OpenReview</a> <a href="https://github.com/loopleap-lab/CipherFlow">Code</a></div></div></article>
+<article id="pub-fhaim"><div class="venue">ICML 2026</div><div><h3>FHAIM: Fully Homomorphic AIM For Private Synthetic Data Generation</h3><p>Mayank Kumar*, Qian Lou, Paulo Barreto, Martine De Cock, Sikha Pentyala</p><div class="note">International Conference on Machine Learning (ICML), 2026 <a href="https://arxiv.org/pdf/2602.05838">Paper</a></div></div></article>
+<article id="pub-universal-bgv"><div class="venue">S&amp;P 2026</div><div><h3>Efficient Arithmetic-and-Comparison Homomorphic Encryption with Space Switching</h3><p>Erwin Eko Wahyudi*, Yan Solihin, Qian Lou</p><div class="note">IEEE Symposium on Security and Privacy (S&amp;P), 2026 <a href="https://arxiv.org/pdf/2604.19890">Paper</a></div></div></article>
+<article id="pub-secureroute"><div class="venue">DAC 2026</div><div><h3>SecureRoute: Input-Adaptive Encrypted Routing for Efficient and Accurate MPC-Based Transformer Inference</h3><p>Yukuan Zhang*, Mengxin Zheng, Qian Lou</p><div class="note">Design Automation Conference (DAC), 2026 <a href="https://arxiv.org/pdf/2604.15499">Paper</a></div></div></article>
+<article id="pub-reliafhe"><div class="venue">ASPLOS 2026</div><div><h3>ReliaFHE: Resilient Design for Fully Homomorphic Encryption Accelerators</h3><p>Fan Li, Mayank Kumar*, Ruizhi Zhu, Mengxin Zheng, Qian Lou, Xin Xin</p><div class="note">ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2026 <a href="https://dl.acm.org/doi/10.1145/3779212.3790211">Paper</a></div></div></article>
+<article id="pub-fhe-coder"><div class="venue">ICLR 2026</div><div><h3>FHE-Coder: Benchmarking Secure Agentic Code Generation for Fully Homomorphic Encryption</h3><p>Mayank Kumar*, Jiaqi Xue, Mengxin Zheng, Qian Lou</p><div class="note">International Conference on Learning Representations (ICLR), 2026 <a href="https://openreview.net/pdf?id=4F1py5vQXm">Paper</a></div></div></article>
+<article id="pub-dictpfl"><div class="venue">NeurIPS 2025</div><div><h3>DictPFL: Efficient and Private Federated Learning on Encrypted Gradients</h3><p>Jiaqi Xue*, Mayank Kumar*, Yuzhang Shang, Shangqian Gao, Rui Ning, Mengxin Zheng, Xiaoqian Jiang, Qian Lou</p><div class="note">Conference on Neural Information Processing Systems (NeurIPS), 2025 <a href="https://arxiv.org/pdf/2510.21086">Paper</a></div></div></article>
+<article id="pub-zkvc"><div class="venue">DAC 2025</div><div><h3>zkVC: Fast Zero-Knowledge Proof for Private and Verifiable Computing</h3><p>Yancheng Zhang*, Mengxin Zheng, Xun Chen, Jingtong Hu, Weidong Shi, Lei Ju, Yan Solihin, Qian Lou</p><div class="note">Design Automation Conference (DAC), 2025 <a href="https://arxiv.org/pdf/2504.12217">Paper</a> <a href="https://github.com/UCF-Lou-Lab-PET/zkformer">Code</a></div></div></article>
+<article id="pub-cipherprune"><div class="venue">ICLR 2025</div><div><h3>CipherPrune: Efficient and Scalable Private Transformer Inference</h3><p>Yancheng Zhang*, Jiaqi Xue*, Mengxin Zheng, Mimi Xie, Mingzhe Zhang, Lei Jiang, Qian Lou</p><div class="note">International Conference on Learning Representations (ICLR), 2025 <a href="https://arxiv.org/pdf/2502.16782">Paper</a> <a href="https://anonymous.4open.science/r/CipherPrune-8AEC">Code</a></div></div></article>
+<article id="pub-dataseal"><div class="venue">S&amp;P 2025</div><div><h3>DataSeal: Ensuring the Verifiability of Private Computation on Encrypted Data</h3><p>Muhammad Husni Santriaji*, Jiaqi Xue*, Yancheng Zhang*, Qian Lou, Yan Solihin</p><div class="note">IEEE Symposium on Security and Privacy (S&amp;P), 2025 <a href="https://arxiv.org/pdf/2410.15215">Paper</a></div></div></article>
+<article id="pub-hemet"><div class="venue">ICML 2021</div><div><h3>HEMET: A Homomorphic-Encryption-Friendly Privacy-Preserving Mobile Neural Network Architecture</h3><p>Qian Lou, Lei Jiang</p><div class="note">International Conference on Machine Learning (ICML), 2021 <a href="https://arxiv.org/pdf/2106.00038">Paper</a></div></div></article>
+<article id="pub-safenet"><div class="venue">ICLR 2021</div><div><h3>SAFENet: A Secure, Accurate, and Fast Neural Network Inference</h3><p>Qian Lou, Yilin Shen, Hongxia Jin, Lei Jiang</p><div class="note">International Conference on Learning Representations (ICLR), 2021 <a href="https://openreview.net/pdf?id=Cz3dbFm5u-">Paper</a></div></div></article>
+<article id="pub-she"><div class="venue">NeurIPS 2019</div><div><h3>SHE: A Fast and Accurate Deep Neural Network for Encrypted Data</h3><p>Qian Lou, Lei Jiang</p><div class="note">Conference on Neural Information Processing Systems (NeurIPS), 2019 <a href="https://proceedings.neurips.cc/paper_files/paper/2019/file/56a3107cad6611c8337ee36d178ca129-Paper.pdf">Paper</a></div></div></article>
 </section>
-
-<section aria-labelledby="funding">
-<h2 id="funding">Funding &amp; Recognition</h2>
-<p>Research and education support spans secure computing, AI systems, healthcare AI, and workforce development.</p>
-<h3>Research &amp; Education Funding</h3>
-<p>PI: Principal Investigator. Co-PI: Co-Principal Investigator.</p>
-<ul class="funding-list">
-<li><span class="funding-year">2026</span><div><strong>Amazon Research Award</strong> <span class="funding-role">(PI)</span><p>Trainium-native controller-guided compression and alignment-preserving post-training.<br />$250K in AWS credits. <a href="https://www.amazon.science/research-awards">[Program]</a></p></div></li>
-<li id="funding-nih"><span class="funding-year">2026</span><div><strong>NIH/NIAID R01</strong> <span class="funding-role">(PI)</span><p>Collaborative AI Agents for Bacterial Infections: A Knowledge-Grounded Framework to Support Clinical Practice Guidelines and Clinical Decision-Making. <a href="https://grants.nih.gov/funding/activity-codes/R01">[Program]</a></p></div></li>
-<li><span class="funding-year">2026</span><div><strong>NSF CyberAI Scholarship for Service (SFS)</strong> <span class="funding-role">(Co-PI)</span><p>CyberAI SFS: Educating Florida's Federal CyberAI Workforce for Secure AI in Space, Defense, and Modeling &amp; Simulation. <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2622846">[Award 2622846]</a></p></div></li>
-<li><span class="funding-year">2026</span><div><strong>NSF CAREER</strong> <span class="funding-role">(PI)</span><p>Scalable, General-Purpose, and Automated Secure Computing for AI Infrastructure. <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2544047">[Award OAC-2544047]</a></p></div></li>
-<li><span class="funding-year">2026</span><div><strong>NSF Research Experiences for Undergraduates (REU)</strong><p>Support for undergraduate research experiences. <a href="https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates">[Program]</a></p></div></li>
-<li><span class="funding-year">2025</span><div><strong>NSF Secure and Trustworthy Cyberspace (SaTC)</strong> <span class="funding-role">(PI)</span><p>Collaborative Research: Privacy-Preserving Synthetic Data Generation. <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2523407">[Award CCF-2523407]</a></p></div></li>
-<li><span class="funding-year">2025</span><div><strong>Department of Defense Pathfinder Program</strong> <span class="funding-role">(PI)</span><p>LLM Security Testing.</p></div></li>
-<li><span class="funding-year">2024</span><div><strong>NSF CISE Core / CSR Small</strong> <span class="funding-role">(PI)</span><p>System Support for Fast, Scalable, and Verifiable Fully Homomorphic Encryption. <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2413232">[Award CNS-2413232]</a></p></div></li>
-<li><span class="funding-year">2024</span><div><strong>Arctic Wolf Networks, Inc.</strong> <span class="funding-role">(Co-PI)</span><p>Industry research support.</p></div></li>
-</ul>
-<h3>Honors &amp; Recognition</h3>
-<ul class="project-list">
-<li><strong>2026: NSF CAREER Award.</strong> <a href="https://www.cecs.ucf.edu/ucf-researcher-aims-to-advance-ai-security-with-nsf-career-award/">[UCF feature]</a></li>
-<li><strong>2026: ASEM-FL Rising Star Award.</strong> <a href="https://www.asemfl.org/rising-stars-portal/">[Program]</a></li>
-<li><strong>2022: Samsung Research Best Paper Award.</strong></li>
-<li><strong>2020: Best Paper Finalist, PACT.</strong></li>
-<li><strong>2018: Best Paper Finalist, ICCAD.</strong></li>
-</ul>
-<p><a href="../index.html#awards">All awards and recognition</a>.</p>
-</section>
-
-<section aria-labelledby="service">
-<h2 id="service">Selected Service &amp; Outreach</h2>
-<ul class="project-list">
-<li><strong>DAC 2026 SPGAI Workshop Chair.</strong> Secure and Private System Design for Generative &amp; Agentic AI. <a href="../SPGAI/">[Workshop]</a></li>
-<li>Program committee service for CCS 2026 and NDSS 2026, and technical program committee service for DAC.</li>
-<li><strong>UCF research feature.</strong> Advancing AI security through the NSF CAREER program. <a href="https://www.cecs.ucf.edu/ucf-researcher-aims-to-advance-ai-security-with-nsf-career-award/">[Read]</a></li>
+<section id="opensource">
+<h2>Open Source</h2>
+<ul class="projects">
+<li><a href="https://github.com/loopleap-lab/CipherFlow">CipherFlow</a> &middot; Compiling models for private inference</li>
+<li><a href="https://fhe-coder.github.io/">FHE-Coder</a> &middot; Programming benchmark and project</li>
+<li><a href="https://github.com/UCF-Lou-Lab-PET/Universal-BGV">Universal-BGV</a> &middot; Encrypted arithmetic and comparison</li>
+<li><a href="https://github.com/UCF-Lou-Lab-PET/zkformer">zkVC</a> &middot; Private verification of matrix computations</li>
 </ul>
 </section>
-
-<footer class="topic-footer">
-<p><a href="../index.html#research">Explore all research areas</a> &nbsp; / &nbsp; <a href="../files/Qian_Lou_CV.pdf">Full CV</a> &nbsp; / &nbsp; <a href="mailto:qian.lou@ucf.edu">Contact</a></p>
-</footer>
+<section id="people">
+<h2>People</h2>
+<p>Selected LoopLeap Lab contributors and their projects:</p>
+<ul class="people">
+<li><strong>Mayank Kumar</strong>: FHE-Coder, FHEvolve and FHAIM.</li>
+<li><strong>Hedong Zhang</strong>: CipherFlow.</li>
+<li><strong>Jiaqi Xue</strong>: FHE-Coder, DataSeal and private learning.</li>
+<li><strong>Yukuan Zhang</strong>: SecureRoute.</li>
+<li><strong>Erwin Eko Wahyudi</strong>: Universal-BGV, with Yan Solihin.</li>
+<li><strong>Yancheng Zhang</strong>: zkVC and CipherPrune.</li>
+</ul>
+<p>Our students have earned the Graduate Dean&rsquo;s Dissertation Completion Fellowship, the FCI Cluster Fellowship and ORC Fellowships. Students and alumni have worked at AMD, Samsung and Amazon, and one graduate joined the faculty at King Khalid University.</p>
+<a href="../loopleap-lab/#people">Students and alumni &rarr;</a>
+</section>
+<section id="funding">
+<h2>Funding &amp; Recognition</h2>
+<h3>Grants and research support</h3>
+<p class="note">Support across my research and education program. Projects most relevant to this topic appear first.</p>
+<ul class="grants">
+<li id="funding-career"><span>2026</span><div><strong><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2544047">NSF CAREER</a></strong> &middot; Principal Investigator<br>Scalable, General-Purpose, and Automated Secure Computing for AI Infrastructure</div></li>
+<li id="funding-core"><span>2024</span><div><strong><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2413232">NSF CISE Core</a></strong> &middot; Principal Investigator<br>System Support for Fast, Scalable, and Verifiable Fully Homomorphic Encryption</div></li>
+<li id="funding-satc"><span>2025</span><div><strong><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2523407">NSF SaTC</a></strong> &middot; Principal Investigator<br>Collaborative Research: Privacy-Preserving Synthetic Data Generation</div></li>
+<li id="funding-nih"><span>2026</span><div><strong><a href="https://grants.nih.gov/funding/activity-codes/R01">NIH/NIAID R01</a></strong> &middot; Principal Investigator<br>Collaborative AI Agents for Bacterial Infections: A Knowledge-Grounded Framework to Support Clinical Practice Guidelines and Clinical Decision-Making</div></li>
+<li id="funding-amazon"><span>2026</span><div><strong><a href="https://www.amazon.science/research-awards">Amazon Research Award</a></strong> &middot; Principal Investigator<br>Trainium-native controller-guided compression and alignment-preserving post-training ($250K in AWS credits)</div></li>
+<li id="funding-sfs"><span>2026</span><div><strong><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2622846">NSF CyberAI Scholarship for Service (SFS)</a></strong> &middot; Co-Principal Investigator<br>CyberAI SFS: Educating Florida&#x27;s Federal CyberAI Workforce for Secure AI in Space, Defense, and Modeling &amp; Simulation</div></li>
+<li id="funding-reu"><span>2026</span><div><strong><a href="https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates">NSF Research Experiences for Undergraduates (REU)</a></strong> &middot; Principal Investigator<br>Support for undergraduate research experiences</div></li>
+<li id="funding-dod"><span>2025</span><div><strong>Department of Defense Pathfinder Program</strong> &middot; Principal Investigator<br>LLM Security Testing</div></li>
+<li id="funding-arctic"><span>2024</span><div><strong>Arctic Wolf Networks, Inc</strong> &middot; Co-Principal Investigator<br>Industry-sponsored research on AI and cybersecurity</div></li>
+</ul>
+<h3>Honors and awards</h3>
+<ul class="honors">
+<li><span>2026</span><div>NSF CAREER Award.</div></li>
+<li><span>2026</span><div><a href="https://www.asemfl.org/rising-stars-portal/">ASEM-FL Rising Star Award.</a></div></li>
+<li><span>2026</span><div>Amazon Research Award.</div></li>
+<li><span>2026</span><div>OpenMined Research Award.</div></li>
+<li><span>2025</span><div>Distinguished Speaker, Warren B. Nelms Annual AIoT Conference.</div></li>
+<li><span>2022</span><div>Samsung Research Best Paper Award.</div></li>
+<li><span>2021</span><div>Luddy Outstanding Research Award, Indiana University Bloomington.</div></li>
+<li><span>2020</span><div>Best Paper Finalist, ACM Parallel Architectures and Compilation Techniques (PACT).</div></li>
+<li><span>2018</span><div>Best Paper Finalist, International Conference on Computer-Aided Design (ICCAD).</div></li>
+</ul>
+</section>
+<section id="service">
+<h2>Selected Service &amp; Outreach</h2>
+<ul>
+<li><strong>Area chair:</strong> NeurIPS, ICML, ICLR and ACL.</li>
+<li><strong>Program committees:</strong> USENIX Security, ACM CCS, NDSS, HPCA, ISCA, DAC and ICCAD. Senior PC at AAAI.</li>
+<li><strong>Workshop chair:</strong> <a href="../SPGAI/">Secure and Private System Design for Generative &amp; Agentic AI</a> at DAC 2026.</li>
+<li><strong>Media:</strong> <a href="https://www.cecs.ucf.edu/ucf-researcher-aims-to-advance-ai-security-with-nsf-career-award/">NSF CAREER research feature</a> and <a href="https://www.wesh.com/article/ucf-professor-anthropic-employee-warning-ai/73676797">WESH 2 News interview</a>.</li>
+</ul>
+</section>
+<footer class="links"><a href="../">Main homepage</a><a href="../files/Qian_Lou_CV_AI_Crypto.pdf">Topic CV</a><a href="../files/Qian_Lou_CV.pdf">General CV</a><a href="../publications.html">Full publication list</a></footer>
 </main>
 </body>
 </html>

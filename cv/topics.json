@@ -1,0 +1,128 @@
+{
+  "general": {
+    "title": "Academic",
+    "pdf": "Qian_Lou_CV",
+    "selected": [],
+    "priority": [
+      "career",
+      "nih",
+      "amazon",
+      "satc"
+    ]
+  },
+  "agentic-ai": {
+    "title": "Agentic AI",
+    "pdf": "Qian_Lou_CV_Agentic_AI",
+    "selected": [
+      77,
+      75,
+      74,
+      73,
+      72,
+      70,
+      69,
+      68,
+      65,
+      64,
+      62,
+      61,
+      59,
+      56,
+      51,
+      46,
+      40,
+      19,
+      18
+    ],
+    "priority": [
+      "nih",
+      "amazon",
+      "career",
+      "dod"
+    ]
+  },
+  "ai-crypto": {
+    "title": "AI and Cryptography",
+    "pdf": "Qian_Lou_CV_AI_Crypto",
+    "selected": [
+      76,
+      66,
+      63,
+      58,
+      56,
+      53,
+      51,
+      47,
+      44,
+      42,
+      40,
+      15,
+      13,
+      5
+    ],
+    "priority": [
+      "career",
+      "core",
+      "satc",
+      "nih"
+    ]
+  },
+  "ai-infra": {
+    "title": "AI Computing and Infrastructure",
+    "pdf": "Qian_Lou_CV_AI_Infrastructure",
+    "selected": [
+      77,
+      75,
+      74,
+      70,
+      69,
+      66,
+      61,
+      60,
+      57,
+      53,
+      21,
+      20,
+      19,
+      18,
+      8
+    ],
+    "priority": [
+      "amazon",
+      "career",
+      "core",
+      "nih"
+    ]
+  },
+  "ai-safety": {
+    "title": "AI Safety and Security",
+    "pdf": "Qian_Lou_CV_AI_Safety",
+    "selected": [
+      73,
+      72,
+      71,
+      68,
+      67,
+      66,
+      64,
+      62,
+      59,
+      56,
+      55,
+      51,
+      46,
+      45,
+      40,
+      33,
+      31,
+      27,
+      24
+    ],
+    "priority": [
+      "dod",
+      "career",
+      "satc",
+      "arctic"
+    ]
+  }
+}

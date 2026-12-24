@@ -1,219 +1,147 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Qian Lou's research on agentic AI: capable and efficient models, collaborative intelligence, trustworthy collaboration, and healthcare applications." />
-<link rel="stylesheet" href="../jemdoc.css?v=20260912f" />
-<link rel="stylesheet" href="../ai-crypto/topic.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Qian Lou | Agentic AI</title>
+<meta name="description" content="He studies how AI agents select models, share context and check one another&#x27;s work. As principal investigator of an NIH R01, he leads research on collaborative agents that help clinicians examine evidence and guidelines for bacterial infections.">
+<link rel="stylesheet" href="../ai-crypto/topic.css?v=loopleap">
 </head>
-<body class="topic-page">
+<body>
 <a class="skip-link" href="#research">Skip to research</a>
-<main id="layout-content">
-<div id="toptitle">
-<p class="backlink"><a href="../index.html">All research / Main homepage</a></p>
-<h1>Qian Lou</h1>
+<main>
+<div class="breadcrumb"><a href="../">Qian Lou</a> / Agentic AI</div>
+<header id="bio">
+<img src="../images/lq.jpg" width="787" height="813" alt="Qian Lou">
+<div class="identity"><h1>Qian Lou</h1><a href="mailto:qian.lou@ucf.edu">qian.lou@ucf.edu</a></div>
+<div class="bio">
+<p>Qian Lou is an assistant professor at the University of Central Florida and leads <a href="../#lab">LoopLeap Lab</a>. He studies how AI agents select models, share context and check one another&#x27;s work. As principal investigator of an NIH R01, he leads research on collaborative agents that help clinicians examine evidence and guidelines for bacterial infections.</p>
+<p>He received the 2026 NSF CAREER Award and leads projects supported by NSF, NIH and Amazon. Previously, he was a senior research scientist at Samsung Research America, where his work contributed to Samsung products.</p>
+<div class="links"><a href="../files/Qian_Lou_CV_Agentic_AI.pdf">Agentic AI CV</a><a href="https://github.com/loopleap-lab">Lab GitHub</a><a href="https://scholar.google.com/citations?user=SBYgXLoAAAAJ">Google Scholar</a><a href="https://www.linkedin.com/in/qianlou/">LinkedIn</a><a href="https://x.com/qianlife22">X</a></div>
 </div>
-
-<div class="profiletop">
-<img src="../images/lq.jpg" alt="Qian Lou" width="250" />
-<div class="toplinks">
-<a href="https://scholar.google.com/citations?user=SBYgXLoAAAAJ">Google Scholar</a>
-<a href="https://www.linkedin.com/in/qianlou/">LinkedIn</a>
-<a href="https://x.com/qianlife22">X</a>
-<a href="mailto:qian.lou@ucf.edu">Email</a>
-</div>
-</div>
-
-<section aria-labelledby="bio">
-<h2 id="bio">Bio</h2>
-<div class="biosection">
-<p>Qian Lou is a researcher and professor at the University of Central Florida, serving as Principal Investigator on projects supported by NSF, NIH, and Amazon. His research connects model innovation, collaborative intelligence, and security to build capable, efficient, and trustworthy AI agents. He studies how models and agents coordinate, use memory, and allocate computation, and how their interactions can remain reliable under resource constraints and security risks. His NIH-supported research brings these questions into knowledge-grounded healthcare decision support.</p>
-<p>He received the <strong>NSF CAREER Award in 2026</strong>. His work appears in leading AI, security, and systems venues, including NeurIPS, ICML, ICLR, ACL, IEEE S&amp;P, and DAC. Before joining UCF, he was a Senior Research Scientist at Samsung AI Center in Mountain View. His work has received a Samsung Research Best Paper Award and Best Paper Finalist honors at PACT and ICCAD.</p>
-</div>
-</section>
-
-<nav class="buttonnav" aria-label="Page sections">
-<a href="#research">Research</a>
-<a href="#healthcare">Healthcare</a>
-<a href="#pubs">Publications</a>
-<a href="#opensource">Open Source</a>
-<a href="#people">People</a>
-<a href="#funding">Funding &amp; Recognition</a>
-<a href="#service">Service</a>
-<a href="../files/Qian_Lou_CV_Agentic_AI.pdf">CV</a>
+</header>
+<nav aria-label="Page sections">
+<a href="#research">Research</a><a href="#pubs">Publications</a><a href="#opensource">Open Source</a><a href="#people">People</a><a href="#funding">Funding &amp; Recognition</a><a href="#service">Service</a>
 </nav>
-
-<section aria-labelledby="research">
-<h2 id="research">Research</h2>
-<p><strong>How can AI agents combine specialized capabilities into collective intelligence that is efficient, reliable, and secure?</strong></p>
-<p>Driven by this question, my research aims to unlock the complementary strengths of models, knowledge, and tools so that AI agents can tackle complex tasks beyond the capabilities of individual models. By making collaboration more effective, affordable, and trustworthy, we aim to expand AI's capabilities, scale its deployment, and enable new applications in healthcare and scientific discovery.</p>
-<p>We pursue this goal through three connected foundations: <em>Capable and efficient models</em>, <em>Collaborative intelligence</em>, and <em>Trustworthy collaboration</em>. We develop model architectures and compression methods that provide efficient building blocks for agents; routing, memory, orchestration, and simulation methods that coordinate models and allocate computation; and attack analysis, evaluation, privacy, and verification mechanisms that address risks in agent interactions and outputs. Our NIH-supported healthcare research brings these foundations together through knowledge-grounded collaborative agents for clinical decision support.</p>
-
-<h3 id="models" class="research-direction">I. Capable and efficient models</h3>
-<p>We develop architectures and compression methods that make model capabilities more affordable and reusable. These model-level foundations support our broader goal of composing specialized capabilities without requiring every agent to use a large, general-purpose model.</p>
+<section id="research">
+<h2>Agentic AI</h2>
+<p class="question">How can AI agents share work without repeating it or passing along a mistake?</p>
+<p>A team of agents can consult more sources than a single model, but each handoff costs time and can carry an error forward. We study how to select the right expertise, reuse useful context and check the evidence behind an answer.</p>
+<h2 id="models">I. Efficient models for specialized tasks</h2>
+<p>A small model may be enough for one step of a task. The next may need a more capable one.</p>
 <ul class="project-list">
-<li><strong>Shared representations.</strong> DictFormer (ICLR 2022) uses a shared dictionary to build a compact Transformer architecture. <a href="https://openreview.net/pdf?id=GWQWAeE9EpB">[Paper]</a></li>
-<li><strong>Efficient specialization.</strong> Our weighted low-rank language model compression work (ICLR 2022) reduces model size while accounting for the importance of model parameters. <a href="https://arxiv.org/pdf/2207.00112">[Paper]</a></li>
+<li><a href="#pub-dictformer">DictFormer</a> shares a dictionary of parameters across a Transformer. Our <a href="#pub-low-rank">low-rank compression</a> work assigns more capacity to weights that matter most. At Samsung, DictFormer contributed to patents and products.</li>
 </ul>
 
-<h3 id="collaboration" class="research-direction">II. Collaborative intelligence</h3>
-<p>We turn individual capabilities into coordinated computation by deciding which models and agents participate, what information they retain, and how much computation they receive. Our approaches connect routing, memory, and workflow design with serving conditions, while simulation supports the search for better collaboration policies.</p>
+<h2 id="collaboration">II. Coordination and shared memory</h2>
+<p>Choosing who should act is only half the problem. Agents also need to decide what to retain and when to stop.</p>
 <ul class="project-list">
-<li><strong>Choosing models and reasoning budgets.</strong> R2-Router (ICML 2026) jointly selects a model and an output-length budget, enabling more flexible quality-cost tradeoffs. <a href="https://arxiv.org/pdf/2602.02823">[Paper]</a></li>
-<li><strong>Memory and coordination.</strong> Our gated-memory routing work (EMNLP 2026) studies which information to retain for efficient multi-agent collaboration. Learning Latency-Aware Orchestration (NeurIPS 2026) studies workflows that reduce unnecessary interactions and execution delays. <a href="#pub-gated-memory">[Memory publication]</a> <a href="#pub-orchestration">[Orchestration publication]</a></li>
-<li><strong>Infrastructure-aware collaboration.</strong> INFRAMIND connects planning, model selection, and scheduling to runtime serving conditions. <a href="https://arxiv.org/pdf/2606.11440">[Preprint]</a></li>
-<li><strong>Simulation and policy search.</strong> AgentServeSim provides serving-system simulation and policy search for LLM agent programs, supporting the study of execution strategies before deployment. <a href="https://arxiv.org/pdf/2606.09613">[Preprint]</a></li>
+<li><a href="#pub-r2-router">R2-Router</a> selects a model and an output budget. <a href="#pub-multiturnroute">MultiTurnRoute</a> evaluates routing as conversations evolve, while <a href="#pub-lamas">LAMaS</a> studies which steps can run together to reduce delay.</li>
+<li><a href="#pub-gated-memory">Gated-memory routing</a> studies which reasoning steps to retain. <a href="#pub-kvsharearena">KVShareArena</a> benchmarks reuse of cached model computations, <a href="#pub-cacheport">CachePort</a> studies reuse across model families and <a href="#pub-kvlease">KVLease</a> allocates memory as demand changes.</li>
 </ul>
 
-<h3 id="trust" class="research-direction">III. Trustworthy collaboration</h3>
-<p>We study how collaboration can fail and develop safeguards for agent interactions, information, and computation. Attack analysis exposes vulnerabilities in memory and communication; evaluation examines output quality; and privacy and verification mechanisms protect sensitive computation and check supported results. These approaches address distinct risks rather than providing a single end-to-end guarantee.</p>
+<h2 id="trust">III. Trustworthy collaboration</h2>
+<p>An agent can inherit a mistake from a document, another agent or a previous interaction. We study these risks separately.</p>
 <ul class="project-list">
-<li><strong>Adversarial memory and interaction.</strong> MemIncept (ICML 2026) investigates memory injections into LLM agents; our conjunctive prompt attack work (ACL 2026, Main Conference Oral) examines security risks in multi-agent systems. <a href="#pub-memincept">[Memory attacks]</a> <a href="#pub-conjunctive">[Prompt attacks]</a></li>
-<li><strong>Evaluation of clinical text.</strong> Our EMNLP 2025 and 2026 studies examine factuality, watermark detectability, style shifts, and helpfulness in medical text, informing how we evaluate information used or produced by agents. <a href="#pub-factuality">[Factuality study]</a> <a href="#pub-clinical-ehr">[Clinical EHR study]</a></li>
-<li><strong>Privacy and verification.</strong> SecureRoute (DAC 2026) protects model routing and inference, while DataSeal (IEEE S&amp;P 2025) checks supported encrypted computations. FHE-Coder (ICLR 2026) illustrates how programming agents can use external functional and security checks. <a href="https://arxiv.org/pdf/2604.15499">[SecureRoute]</a> <a href="https://arxiv.org/pdf/2410.15215">[DataSeal]</a> <a href="https://openreview.net/pdf?id=4F1py5vQXm">[FHE-Coder]</a></li>
+<li><a href="#pub-badrag">BadRAG</a> examines risks in retrieval, <a href="#pub-memincept">MemIncept</a> studies agent memory and our <a href="#pub-conjunctive">multi-agent prompt study</a> examines interactions. <a href="#pub-redphys">RedPhys</a> extends evaluation to models and agents that interpret physical scenes.</li>
+<li>Our <a href="#pub-moe-safety">mixture-of-experts study</a> asks whether routing can improve safety within a model. <a href="#pub-fhe-coder">FHE-Coder</a> illustrates a different safeguard: checking an agent’s code against explicit requirements.</li>
+</ul>
+
+<h2 id="healthcare">IV. Collaborative agents for healthcare</h2>
+<p>In our ongoing NIH/NIAID R01, we study how agents can help clinicians compare evidence about bacterial infections with clinical guidelines.</p>
+<ul class="project-list">
+<li>Our studies of <a href="#pub-factuality">factuality</a> and <a href="#pub-clinical-ehr">clinical text watermarking</a> help define what to evaluate. Clinical benefits still require validation and clinician oversight.</li>
+</ul>
+<p class="preprints">Related preprints: <a href="https://arxiv.org/abs/2606.11440">INFRAMIND</a> studies serving conditions, and <a href="https://arxiv.org/abs/2606.09613">AgentServeSim</a> simulates agent workloads.</p>
+</section>
+<section id="pubs">
+<h2>Selected Publications</h2>
+<p class="note">* Students and staff under my supervision. <a href="../publications.html">Full publication list &rarr;</a></p>
+<article id="pub-kvlease"><div class="venue">ICLR 2027</div><div><h3>KVLease: Dynamic KV Memory Sharing for Mixture-of-Models Inference</h3><p>Ahasan Kabir*, Mengxin Zheng, Qian Lou</p><div class="note">International Conference on Learning Representations (ICLR), 2027 <a href="https://openreview.net/forum?id=ws9A4dwlOj">OpenReview</a></div></div></article>
+<article id="pub-cacheport"><div class="venue">ICLR 2027</div><div><h3>Read Once, Reuse Across LLM Families: KV Cache Sharing with CachePort</h3><p>Hedong Zhang*, Mengxin Zheng, Qian Lou</p><div class="note">International Conference on Learning Representations (ICLR), 2027 <a href="https://openreview.net/forum?id=UayP4hPa6q">OpenReview</a></div></div></article>
+<article id="pub-kvsharearena"><div class="venue">ICLR 2027</div><div><h3>KVShareArena: KV-Cache Reuse Across Contexts and Model Checkpoints</h3><p>Xi Shi*, Mengxin Zheng, Qian Lou</p><div class="note">International Conference on Learning Representations (ICLR), 2027 <a href="https://openreview.net/forum?id=VeFsdb2Do6">OpenReview</a></div></div></article>
+<article id="pub-moe-safety"><div class="venue">ICLR 2027</div><div><h3>From Capability to Alignment: Repurposing MoE Routing for Safety</h3><p>Jiaqi Xue*, Mengxin Zheng, Qian Lou</p><div class="note">International Conference on Learning Representations (ICLR), 2027 <a href="https://openreview.net/forum?id=7Idfb1oBwM">OpenReview</a></div></div></article>
+<article id="pub-badrag"><div class="venue">SaTML 2027</div><div><h3>BadRAG: Identifying Vulnerabilities in Retrieval Augmented Generation of Large Language Models</h3><p>Jiaqi Xue*, Mengxin Zheng, Yebowen Hu, Fei Liu, Xun Chen, Qian Lou</p><div class="note">IEEE Conference on Secure and Trustworthy Machine Learning (SaTML), 2027 <a href="https://arxiv.org/abs/2406.00083">Preprint</a></div></div></article>
+<article id="pub-multiturnroute"><span id="pub-chain-of-route"></span><div class="venue">NeurIPS 2026</div><div><h3>MultiTurnRoute: A Platform for Building and Evaluating Multi-Turn LLM Routers</h3><p>Jiaqi Xue*, Mengxin Zheng, Heng Huang, Qian Lou</p><div class="note">Advances in Neural Information Processing Systems (NeurIPS), 2026 <a href="https://openreview.net/forum?id=CPCK7uqzh3">OpenReview</a> <a href="https://github.com/loopleap-lab/MultiTurnRoute">Code</a></div></div></article>
+<article id="pub-lamas"><span id="pub-orchestration"></span><div class="venue">NeurIPS 2026</div><div><h3>LAMaS: A Modular Platform for Learning Low-Latency Multi-Agent Orchestration</h3><p>Xi Shi*, Mengxin Zheng, Qian Lou</p><div class="note">Advances in Neural Information Processing Systems (NeurIPS), 2026 <a href="https://openreview.net/forum?id=fbWOBQEle5">OpenReview</a> <a href="https://github.com/loopleap-lab/LAMaS">Code</a></div></div></article>
+<article id="pub-redphys"><span id="pub-realm"></span><div class="venue">NeurIPS 2026</div><div><h3>RedPhys: An Extensible Red-Teaming Platform for Physical-World Models and Agents</h3><p>Yifei Zhao*, Qian Lou, Mengxin Zheng</p><div class="note">Advances in Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track, 2026 <a href="https://openreview.net/forum?id=3i6F1xinFk">OpenReview</a> <a href="https://github.com/loopleap-lab/RedPhys">Code</a></div></div></article>
+<article id="pub-gated-memory"><div class="venue">EMNLP 2026</div><div><h3>Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems</h3><p>Rakibul Hasan Rajib*, Mengxin Zheng, Qian Lou</p><div class="note">Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference, 2026 </div></div></article>
+<article id="pub-clinical-ehr"><div class="venue">EMNLP 2026</div><div><h3>Evaluating LLM Watermarking for Clinical EHR: Detectability, Style Shifts, and Helpfulness</h3><p>Rochana Prih Hastuti*, Rian Adam Rajagede, Mengxin Zheng, Qian Lou</p><div class="note">Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference, 2026 </div></div></article>
+<article id="pub-memincept"><div class="venue">ICML 2026</div><div><h3>MemIncept: Steering LLM Agents via Cooperative Stealthy Memory Injections</h3><p>Nan Yan, Qian Lou, Jiarong Xing</p><div class="note">International Conference on Machine Learning (ICML), 2026 </div></div></article>
+<article id="pub-r2-router"><div class="venue">ICML 2026</div><div><h3>R2-Router: A New Paradigm for LLM Routing with Reasoning</h3><p>Jiaqi Xue *, Qian Lou, Jiarong Xing, Heng Huang</p><div class="note">International Conference on Machine Learning (ICML), 2026 <a href="https://arxiv.org/pdf/2602.02823">Paper</a></div></div></article>
+<article id="pub-conjunctive"><div class="venue">ACL 2026</div><div><h3>Conjunctive Prompt Attacks in Multi-Agent LLM Systems</h3><p>Nokimul Hasan Arif*, Qian Lou, Mengxin Zheng</p><div class="note">Annual Meeting of the Association for Computational Linguistics (ACL), Main Conference Oral, 2026 </div></div></article>
+<article id="pub-secureroute"><div class="venue">DAC 2026</div><div><h3>SecureRoute: Input-Adaptive Encrypted Routing for Efficient and Accurate MPC-Based Transformer Inference</h3><p>Yukuan Zhang*, Mengxin Zheng, Qian Lou</p><div class="note">Design Automation Conference (DAC), 2026 <a href="https://arxiv.org/pdf/2604.15499">Paper</a></div></div></article>
+<article id="pub-fhe-coder"><div class="venue">ICLR 2026</div><div><h3>FHE-Coder: Benchmarking Secure Agentic Code Generation for Fully Homomorphic Encryption</h3><p>Mayank Kumar*, Jiaqi Xue, Mengxin Zheng, Qian Lou</p><div class="note">International Conference on Learning Representations (ICLR), 2026 <a href="https://openreview.net/pdf?id=4F1py5vQXm">Paper</a></div></div></article>
+<article id="pub-factuality"><div class="venue">EMNLP 2025</div><div><h3>Factuality Beyond Coherence: Evaluating LLM Watermarking Methods for Medical Texts</h3><p>Rochana Prih Hastuti*, Rian Adam Rajagede, Mansour Al Ghanim*, Mengxin Zheng, Qian Lou</p><div class="note">Conference on Empirical Methods in Natural Language Processing (EMNLP), 2025 </div></div></article>
+<article id="pub-dataseal"><div class="venue">S&amp;P 2025</div><div><h3>DataSeal: Ensuring the Verifiability of Private Computation on Encrypted Data</h3><p>Muhammad Husni Santriaji*, Jiaqi Xue*, Yancheng Zhang*, Qian Lou, Yan Solihin</p><div class="note">IEEE Symposium on Security and Privacy (S&amp;P), 2025 <a href="https://arxiv.org/pdf/2410.15215">Paper</a></div></div></article>
+<article id="pub-low-rank"><div class="venue">ICLR 2022</div><div><h3>Language model compression with weighted low-rank factorization</h3><p>Yen-Chang Hsu, Ting Hua, Sungen Chang, Qian Lou, Yilin Shen, Hongxia Jin</p><div class="note">International Conference on Learning Representations (ICLR), 2022 <a href="https://arxiv.org/pdf/2207.00112">Paper</a></div></div></article>
+<article id="pub-dictformer"><div class="venue">ICLR 2022</div><div><h3>DictFormer: Tiny Transformer with Shared Dictionary</h3><p>Qian Lou, Ting Hua, Yen-Chang Hsu, Yilin Shen, Hongxia Jin</p><div class="note">International Conference on Learning Representations (ICLR), 2022 <a href="https://openreview.net/pdf?id=GWQWAeE9EpB">Paper</a></div></div></article>
+</section>
+<section id="opensource">
+<h2>Open Source</h2>
+<ul class="projects">
+<li><a href="https://github.com/loopleap-lab/R2-Router">R2-Router</a> &middot; Model selection and reasoning budgets</li>
+<li><a href="https://github.com/loopleap-lab/MultiTurnRoute">MultiTurnRoute</a> &middot; Routing across conversation turns</li>
+<li><a href="https://github.com/loopleap-lab/LAMaS">LAMaS</a> &middot; Low-latency agent coordination</li>
+<li><a href="https://github.com/loopleap-lab/RedPhys">RedPhys</a> &middot; Evaluation of physical-world models and agents</li>
+<li><a href="https://fhe-coder.github.io/">FHE-Coder</a> &middot; Programming benchmark and project</li>
 </ul>
 </section>
-
-<section aria-labelledby="healthcare">
-<h2 id="healthcare">Healthcare: An Integrating Application</h2>
-<p>Our <strong>NIH/NIAID R01</strong> supports research on knowledge-grounded collaborative AI agents for bacterial infection decision support. This application connects <em>capable and efficient models</em> with clinical knowledge, <em>collaborative intelligence</em> with evidence and task coordination, and <em>trustworthy collaboration</em> with evaluation of reliability, privacy, and safety.</p>
-<p><strong>Ongoing research and intended impact.</strong> We aim to help clinicians use relevant evidence and clinical practice guidelines through coordinated AI assistance. Clinical requirements and evaluation will, in turn, guide improvements to our models, collaboration methods, and safeguards. These are funded research objectives, not demonstrated clinical benefits; clinical validation and clinician oversight remain essential. <a href="#funding-nih">[Project and funding]</a></p>
+<section id="people">
+<h2>People</h2>
+<p>Selected LoopLeap Lab contributors and their projects:</p>
+<ul class="people">
+<li><strong>Jiaqi Xue</strong>: R2-Router, MultiTurnRoute and safer routing.</li>
+<li><strong>Xi Shi</strong>: LAMaS and KVShareArena.</li>
+<li><strong>Hedong Zhang</strong>: CachePort.</li>
+<li><strong>Ahasan Kabir</strong>: KVLease and hardware-aware serving.</li>
+<li><strong>Rakibul Hasan Rajib</strong>: gated-memory routing.</li>
+<li><strong>Nokimul Hasan Arif</strong>: multi-agent prompt evaluation.</li>
+<li><strong>Rochana Prih Hastuti</strong>: clinical text evaluation.</li>
+<li><strong>Mayank Kumar</strong>: FHE-Coder.</li>
+<li><strong>Yifei Zhao</strong>: RedPhys.</li>
+</ul>
+<p>Our students have earned the Graduate Dean&rsquo;s Dissertation Completion Fellowship, the FCI Cluster Fellowship and ORC Fellowships. Students and alumni have worked at AMD, Samsung and Amazon, and one graduate joined the faculty at King Khalid University.</p>
+<a href="../loopleap-lab/#people">Students and alumni &rarr;</a>
 </section>
-
-<section aria-labelledby="pubs">
-<h2 id="pubs">Selected Publications</h2>
-<p class="publication-note">* indicates students and staff under my supervision. Earlier model and secure-computing papers provide foundations for this agenda. <a href="../index.html#pubs">Complete publication list</a>.</p>
-<table id="pub-chain-of-route" class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 26]</b> Chain-of-Route: State-Aware LLM Routing for Multi-Turn Conversations <br />
-Jiaqi Xue*, Mengxin Zheng, Heng Huang, Qian Lou <br />
-<i>Advances in Neural Information Processing Systems (NeurIPS), 2026</i>
-</p></td></tr></table>
-
-<table id="pub-orchestration" class="imgtable pubentry"><tr><td align="left"><p><b>[NeurIPS 26]</b> Learning Latency-Aware Orchestration for Multi-Agent Systems <br />
-Xi Shi*, Mengxin Zheng, Qian Lou <br />
-<i>Advances in Neural Information Processing Systems (NeurIPS), 2026</i>
-</p></td></tr></table>
-
-<table id="pub-gated-memory" class="imgtable pubentry"><tr><td align="left"><p><b>[EMNLP 26]</b> Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems <br />
-Rakibul Hasan Rajib*, Mengxin Zheng, Qian Lou <br />
-<i>Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference, 2026</i>
-</p></td></tr></table>
-
-<table id="pub-clinical-ehr" class="imgtable pubentry"><tr><td align="left"><p><b>[EMNLP 26]</b> Evaluating LLM Watermarking for Clinical EHR: Detectability, Style Shifts, and Helpfulness <br />
-Rochana Prih Hastuti*, Rian Adam Rajagede, Mengxin Zheng, Qian Lou <br />
-<i>Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference, 2026</i>
-</p></td></tr></table>
-
-<table id="pub-memincept" class="imgtable pubentry"><tr><td align="left"><p><b>[ICML 26]</b> MemIncept: Steering LLM Agents via Cooperative Stealthy Memory Injections <br />
-Nan Yan, Qian Lou, Jiarong Xing <br />
-<i>International Conference on Machine Learning (ICML), 2026</i>
-</p></td></tr></table>
-
-<table id="pub-r2-router" class="imgtable pubentry"><tr><td align="left"><p><b>[ICML 26]</b> R2-Router: A New Paradigm for LLM Routing with Reasoning <br />
-Jiaqi Xue *, Qian Lou, Jiarong Xing, Heng Huang <br />
-<i>International Conference on Machine Learning (ICML), 2026</i><br />[<a href="https://arxiv.org/pdf/2602.02823">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-conjunctive" class="imgtable pubentry"><tr><td align="left"><p><b>[ACL 26]</b> Conjunctive Prompt Attacks in Multi-Agent LLM Systems <br />
-Nokimul Hasan Arif*, Qian Lou, Mengxin Zheng <br />
-<i>Annual Meeting of the Association for Computational Linguistics (ACL), Main Conference Oral, 2026</i>
-</p></td></tr></table>
-
-<table id="pub-secureroute" class="imgtable pubentry"><tr><td align="left"><p><b>[DAC 26]</b> SecureRoute: Input-Adaptive Encrypted Routing for Efficient and Accurate MPC-Based Transformer Inference <br />
-Yukuan Zhang*, Mengxin Zheng, Qian Lou <br />
-<i>Design Automation Conference (DAC), 2026</i><br />[<a href="https://arxiv.org/pdf/2604.15499">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-fhe-coder" class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 26]</b> FHE-Coder: Secure Agentic Code Generation for Fully Homomorphic Encryption <br />
-Mayank Kumar*, Jiaqi Xue, Mengxin Zheng, Qian Lou <br />
-<i>International Conference on Learning Representations (ICLR), 2026</i><br />[<a href="https://openreview.net/pdf?id=4F1py5vQXm">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-factuality" class="imgtable pubentry"><tr><td align="left"><p><b>[EMNLP 25]</b> Factuality Beyond Coherence: Evaluating LLM Watermarking Methods for Medical Texts <br />
-Rochana Prih Hastuti*, Rian Adam Rajagede, Mansour Al Ghanim*, Mengxin Zheng, Qian Lou <br />
-<i>Conference on Empirical Methods in Natural Language Processing (EMNLP), 2025</i>
-</p></td></tr></table>
-
-<table id="pub-dataseal" class="imgtable pubentry"><tr><td align="left"><p><b>[S&amp;P 25]</b> DataSeal: Ensuring the Verifiability of Private Computation on Encrypted Data <br />
-Muhammad Husni Santriaji*, Jiaqi Xue*, Yancheng Zhang*, Qian Lou, Yan Solihin <br />
-<i>IEEE Symposium on Security and Privacy (S&amp;P), 2025</i><br />[<a href="https://arxiv.org/pdf/2410.15215">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-low-rank" class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 22]</b> Language model compression with weighted low-rank factorization <br />
-Yen-Chang Hsu, Ting Hua, Sungen Chang, Qian Lou, Yilin Shen, Hongxia Jin <br />
-<i>International Conference on Learning Representations (ICLR), 2022</i><br />[<a href="https://arxiv.org/pdf/2207.00112">Paper (PDF)</a>]
-</p></td></tr></table>
-
-<table id="pub-dictformer" class="imgtable pubentry"><tr><td align="left"><p><b>[ICLR 22]</b> DictFormer: Tiny Transformer with Shared Dictionary <br />
-Qian Lou, Ting Hua, Yen-Chang Hsu, Yilin Shen, Hongxia Jin <br />
-<i>International Conference on Learning Representations (ICLR), 2022</i><br />[<a href="https://openreview.net/pdf?id=GWQWAeE9EpB">Paper (PDF)</a>]
-</p></td></tr></table>
-</section>
-
-<section aria-labelledby="opensource">
-<h2 id="opensource">Open Source</h2>
-<ul class="project-list">
-<li><a href="https://github.com/UCF-ML-Research/R2-Router">R2-Router</a>: reasoning-based model routing and output-budget selection.</li>
-<li><a href="https://github.com/UCF-ML-Research">UCF-ML-Research</a>: our group's efficient and trustworthy machine learning repositories.</li>
-<li><a href="https://fhe-coder.github.io/">FHE-Coder</a>: benchmark and project resources for cryptographic programming agents.</li>
-<li><a href="https://github.com/UCF-Lou-Lab-PET">UCF-Lou-Lab-PET</a>: privacy-preserving computing and AI resources.</li>
+<section id="funding">
+<h2>Funding &amp; Recognition</h2>
+<h3>Grants and research support</h3>
+<p class="note">Support across my research and education program. Projects most relevant to this topic appear first.</p>
+<ul class="grants">
+<li id="funding-nih"><span>2026</span><div><strong><a href="https://grants.nih.gov/funding/activity-codes/R01">NIH/NIAID R01</a></strong> &middot; Principal Investigator<br>Collaborative AI Agents for Bacterial Infections: A Knowledge-Grounded Framework to Support Clinical Practice Guidelines and Clinical Decision-Making</div></li>
+<li id="funding-amazon"><span>2026</span><div><strong><a href="https://www.amazon.science/research-awards">Amazon Research Award</a></strong> &middot; Principal Investigator<br>Trainium-native controller-guided compression and alignment-preserving post-training ($250K in AWS credits)</div></li>
+<li id="funding-career"><span>2026</span><div><strong><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2544047">NSF CAREER</a></strong> &middot; Principal Investigator<br>Scalable, General-Purpose, and Automated Secure Computing for AI Infrastructure</div></li>
+<li id="funding-dod"><span>2025</span><div><strong>Department of Defense Pathfinder Program</strong> &middot; Principal Investigator<br>LLM Security Testing</div></li>
+<li id="funding-core"><span>2024</span><div><strong><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2413232">NSF CISE Core</a></strong> &middot; Principal Investigator<br>System Support for Fast, Scalable, and Verifiable Fully Homomorphic Encryption</div></li>
+<li id="funding-satc"><span>2025</span><div><strong><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2523407">NSF SaTC</a></strong> &middot; Principal Investigator<br>Collaborative Research: Privacy-Preserving Synthetic Data Generation</div></li>
+<li id="funding-sfs"><span>2026</span><div><strong><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2622846">NSF CyberAI Scholarship for Service (SFS)</a></strong> &middot; Co-Principal Investigator<br>CyberAI SFS: Educating Florida&#x27;s Federal CyberAI Workforce for Secure AI in Space, Defense, and Modeling &amp; Simulation</div></li>
+<li id="funding-reu"><span>2026</span><div><strong><a href="https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates">NSF Research Experiences for Undergraduates (REU)</a></strong> &middot; Principal Investigator<br>Support for undergraduate research experiences</div></li>
+<li id="funding-arctic"><span>2024</span><div><strong>Arctic Wolf Networks, Inc</strong> &middot; Co-Principal Investigator<br>Industry-sponsored research on AI and cybersecurity</div></li>
+</ul>
+<h3>Honors and awards</h3>
+<ul class="honors">
+<li><span>2026</span><div>NSF CAREER Award.</div></li>
+<li><span>2026</span><div><a href="https://www.asemfl.org/rising-stars-portal/">ASEM-FL Rising Star Award.</a></div></li>
+<li><span>2026</span><div>Amazon Research Award.</div></li>
+<li><span>2026</span><div>OpenMined Research Award.</div></li>
+<li><span>2025</span><div>Distinguished Speaker, Warren B. Nelms Annual AIoT Conference.</div></li>
+<li><span>2022</span><div>Samsung Research Best Paper Award.</div></li>
+<li><span>2021</span><div>Luddy Outstanding Research Award, Indiana University Bloomington.</div></li>
+<li><span>2020</span><div>Best Paper Finalist, ACM Parallel Architectures and Compilation Techniques (PACT).</div></li>
+<li><span>2018</span><div>Best Paper Finalist, International Conference on Computer-Aided Design (ICCAD).</div></li>
 </ul>
 </section>
-
-<section aria-labelledby="people">
-<h2 id="people">People</h2>
-<p>Selected student contributors span model routing, collaborative agents, evaluation, and secure programming:</p>
-<ul class="project-list">
-<li><strong>Jiaqi Xue</strong>: R2-Router and Chain-of-Route.</li>
-<li><strong>Ahasan Kabir</strong>: INFRAMIND and hardware-aware model serving.</li>
-<li><strong>Xi Shi</strong>: latency-aware multi-agent orchestration.</li>
-<li><strong>Rakibul Hasan Rajib</strong>: gated-memory routing for multi-agent collaboration.</li>
-<li><strong>Nokimul Hasan Arif</strong>: conjunctive prompt attacks in multi-agent systems.</li>
-<li><strong>Rochana Prih Hastuti</strong>: clinical-text evaluation and watermarking.</li>
-<li><strong>Mayank Kumar</strong>: FHE-Coder and secure agentic programming.</li>
-</ul>
-<p><a href="../index.html#students">Meet the full research group</a>.</p>
-</section>
-
-<section aria-labelledby="funding">
-<h2 id="funding">Funding &amp; Recognition</h2>
-<p>Support across my research program spans AI systems, healthcare AI, secure computing, and workforce development. The NIH project directly supports the healthcare direction described above; other awards support complementary research and education.</p>
-<h3>Research &amp; Education Funding</h3>
-<p>PI: Principal Investigator. Co-PI: Co-Principal Investigator.</p>
-<ul class="funding-list">
-<li><span class="funding-year">2026</span><div><strong>Amazon Research Award</strong> <span class="funding-role">(PI)</span><p>Trainium-native controller-guided compression and alignment-preserving post-training.<br />$250K in AWS credits. <a href="https://www.amazon.science/research-awards">[Program]</a></p></div></li>
-<li id="funding-nih"><span class="funding-year">2026</span><div><strong>NIH/NIAID R01</strong> <span class="funding-role">(PI)</span><p>Collaborative AI Agents for Bacterial Infections: A Knowledge-Grounded Framework to Support Clinical Practice Guidelines and Clinical Decision-Making. <a href="https://grants.nih.gov/funding/activity-codes/R01">[Program]</a></p></div></li>
-<li><span class="funding-year">2026</span><div><strong>NSF CyberAI Scholarship for Service (SFS)</strong> <span class="funding-role">(Co-PI)</span><p>CyberAI SFS: Educating Florida's Federal CyberAI Workforce for Secure AI in Space, Defense, and Modeling &amp; Simulation. <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2622846">[Award 2622846]</a></p></div></li>
-<li><span class="funding-year">2026</span><div><strong>NSF CAREER</strong> <span class="funding-role">(PI)</span><p>Scalable, General-Purpose, and Automated Secure Computing for AI Infrastructure. <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2544047">[Award OAC-2544047]</a></p></div></li>
-<li><span class="funding-year">2026</span><div><strong>NSF Research Experiences for Undergraduates (REU)</strong><p>Support for undergraduate research experiences. <a href="https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates">[Program]</a></p></div></li>
-<li><span class="funding-year">2025</span><div><strong>NSF Secure and Trustworthy Cyberspace (SaTC)</strong> <span class="funding-role">(PI)</span><p>Collaborative Research: Privacy-Preserving Synthetic Data Generation. <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2523407">[Award CCF-2523407]</a></p></div></li>
-<li><span class="funding-year">2025</span><div><strong>Department of Defense Pathfinder Program</strong> <span class="funding-role">(PI)</span><p>LLM Security Testing.</p></div></li>
-<li><span class="funding-year">2024</span><div><strong>NSF CISE Core / CSR Small</strong> <span class="funding-role">(PI)</span><p>System Support for Fast, Scalable, and Verifiable Fully Homomorphic Encryption. <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2413232">[Award CNS-2413232]</a></p></div></li>
-<li><span class="funding-year">2024</span><div><strong>Arctic Wolf Networks, Inc.</strong> <span class="funding-role">(Co-PI)</span><p>Industry research support.</p></div></li>
-</ul>
-<h3>Honors &amp; Recognition</h3>
-<ul class="project-list">
-<li><strong>2026: NSF CAREER Award.</strong> <a href="https://www.cecs.ucf.edu/ucf-researcher-aims-to-advance-ai-security-with-nsf-career-award/">[UCF feature]</a></li>
-<li><strong>2026: ASEM-FL Rising Star Award.</strong> <a href="https://www.asemfl.org/rising-stars-portal/">[Program]</a></li>
-<li><strong>2022: Samsung Research Best Paper Award.</strong></li>
-<li><strong>2020: Best Paper Finalist, PACT.</strong></li>
-<li><strong>2018: Best Paper Finalist, ICCAD.</strong></li>
-</ul>
-<p><a href="../index.html#awards">All awards and recognition</a>.</p>
-</section>
-
-<section aria-labelledby="service">
-<h2 id="service">Selected Service &amp; Outreach</h2>
-<ul class="project-list">
-<li><strong>Area Chair:</strong> NeurIPS, ICLR, and ACL.</li>
-<li><strong>DAC 2026 SPGAI Workshop Chair.</strong> Secure and Private System Design for Generative &amp; Agentic AI. <a href="../SPGAI/">[Workshop]</a></li>
-<li><strong>WESH 2 News interview.</strong> Public discussion of AI safety. <a href="https://www.wesh.com/article/ucf-professor-anthropic-employee-warning-ai/73676797">[Interview]</a></li>
+<section id="service">
+<h2>Selected Service &amp; Outreach</h2>
+<ul>
+<li><strong>Area chair:</strong> NeurIPS, ICML, ICLR and ACL.</li>
+<li><strong>Program committees:</strong> USENIX Security, ACM CCS, NDSS, HPCA, ISCA, DAC and ICCAD. Senior PC at AAAI.</li>
+<li><strong>Workshop chair:</strong> <a href="../SPGAI/">Secure and Private System Design for Generative &amp; Agentic AI</a> at DAC 2026.</li>
+<li><strong>Media:</strong> <a href="https://www.cecs.ucf.edu/ucf-researcher-aims-to-advance-ai-security-with-nsf-career-award/">NSF CAREER research feature</a> and <a href="https://www.wesh.com/article/ucf-professor-anthropic-employee-warning-ai/73676797">WESH 2 News interview</a>.</li>
 </ul>
 </section>
-<footer class="topic-footer">
-<p><a href="../index.html">Main homepage</a> &nbsp; / &nbsp; <a href="../ai-crypto/">AI &amp; Cryptography</a> &nbsp; / &nbsp; <a href="../files/Qian_Lou_CV.pdf">Full academic CV</a> &nbsp; / &nbsp; <a href="mailto:qian.lou@ucf.edu">Contact</a></p>
-</footer>
+<footer class="links"><a href="../">Main homepage</a><a href="../files/Qian_Lou_CV_Agentic_AI.pdf">Topic CV</a><a href="../files/Qian_Lou_CV.pdf">General CV</a><a href="../publications.html">Full publication list</a></footer>
 </main>
 </body>
 </html>
